@@ -1,0 +1,80 @@
+{"konu":"Çift çekim","mesaj":"Bu ay kartımdan iki kere abonelik ücreti alınmış, birini geri yatırın.","etiket":"PAYMENT"}
+{"konu":"yıllık plan","mesaj":"aylıktan yıllığa geçersem kalan günlerim ne olur","etiket":"PAYMENT"}
+{"konu":"Fiş lazım","mesaj":"Şirket için harcama yapacağım, geçen ayın ödemesinin belgesini nereden indiririm?","etiket":"PAYMENT"}
+{"konu":"Hata verdi","mesaj":"Yenile butonuna basınca sayfa beyaz kaldı, sonra telefonuma 89 TL harcama bildirimi düştü. Paket hâlâ pasif görünüyor.","etiket":"PAYMENT","not":"hata + para"}
+{"konu":"Ceza aldım","mesaj":"Hesabım iki hafta kapalı kalacakmış, itiraz etmiyorum ama o iki haftanın parasını geri alabilir miyim?","etiket":"PAYMENT","not":"ceza var ama istek iade"}
+{"konu":"Hesap kapandı","mesaj":"Üyeliğimi kapattım ama kredi kartımdan kesinti devam ediyor.","etiket":"PAYMENT","not":"hesap + çekim"}
+{"konu":"ogrenci indirimi","mesaj":"ogrenciyim indirimli paket var mi, belge istiyor musunuz","etiket":"PAYMENT"}
+{"konu":"Hediye kartı","mesaj":"Doğum günümde hediye edilen kartın kodunu girdim, geçersiz diyor. Bakiyem yüklenmedi.","etiket":"PAYMENT"}
+{"konu":"Yenileme","mesaj":"Otomatik uzatmayı kapatmak istiyorum, bir daha kartımdan para alınmasın.","etiket":"PAYMENT"}
+{"konu":"Kalite","mesaj":"Görüntü kalitesi vaat edildiği gibi değil, üst pakete boşuna para verdim, ücret farkını iade edin.","etiket":"PAYMENT","not":"kalite ama istek iade"}
+{"konu":"Şifre","mesaj":"Yeni şifre belirliyorum, 'bağlantının süresi doldu' diyor.","etiket":"ACCOUNT"}
+{"konu":"hesabım yok oldu","mesaj":"facebook ile giriyordum artık o seçenek çıkmıyor hesabıma nasıl ulaşacağım","etiket":"ACCOUNT"}
+{"konu":"Telefon değişti","mesaj":"Eski hattım kapandı, giriş kodu oraya gidiyor. Numaramı güncellemem lazım.","etiket":"ACCOUNT"}
+{"konu":"Tanımadığım cihaz","mesaj":"Hesabımda Ankara'dan bir oturum görünüyor, ben hiç gitmedim. Biri girmiş olabilir.","etiket":"ACCOUNT","not":"şüpheli giriş"}
+{"konu":"Biyografi","mesaj":"Hakkımda yazısını değiştiriyorum, kaydedildi diyor ama eski yazı duruyor.","etiket":"ACCOUNT","not":"kendi profili, hata gibi"}
+{"konu":"Üyelik silme","mesaj":"Bu siteyle işim kalmadı, tüm verilerimle birlikte hesabımı kaldırın.","etiket":"ACCOUNT"}
+{"konu":"Mail onayı","mesaj":"Üye oldum ama aktivasyon linki gelmedi, spam kutusunda da yok.","etiket":"ACCOUNT"}
+{"konu":"hesap calindi","mesaj":"sifrem degismis mailim degismis benim hesabimi geri verin","etiket":"ACCOUNT"}
+{"konu":"Gizlilik","mesaj":"Profilimi herkese kapalı yapmak istiyorum, ayar nerede bulamadım.","etiket":"ACCOUNT"}
+{"konu":"Yanlış şifre","mesaj":"Beş kez yanlış girdim, 15 dakika bekleyin diyor, süre geçti hâlâ girmiyor.","etiket":"ACCOUNT","not":"deneme kilidi, yaptırım değil"}
+{"konu":"Haksız ban","mesaj":"Hiçbir kural ihlali yapmadım ama hesabım kalıcı olarak kapatıldı. Lütfen tekrar inceleyin.","etiket":"BAN_APPEAL"}
+{"konu":"Giremiyorum","mesaj":"Giriş ekranında 'Topluluk kurallarını ihlal ettiğiniz için erişiminiz durduruldu' yazıyor, ne yaptığımı bilmiyorum.","etiket":"BAN_APPEAL","not":"giriş + yaptırım"}
+{"konu":"yorum","mesaj":"yorum kutusu kilitli 5 gun yazamazsiniz diyor benim sucum ne","etiket":"BAN_APPEAL","not":"ban kelimesi yok"}
+{"konu":"Süre doldu","mesaj":"Bir haftalık cezam dün bitti ama hâlâ sohbete yazamıyorum, kaldırılmamış galiba.","etiket":"BAN_APPEAL"}
+{"konu":"IP","mesaj":"Yurt evindeyim, internetimizin IP'si engellenmiş diye siteye giremiyoruz. Biz bir şey yapmadık.","etiket":"BAN_APPEAL"}
+{"konu":"Uyarı","mesaj":"Hesabıma 'son uyarı' geldi, bir şey yapmadım. Bu uyarının kaldırılmasını talep ediyorum.","etiket":"BAN_APPEAL"}
+{"konu":"Yanlış anlaşılma","mesaj":"Şaka olarak yazdığım yorum yüzünden susturuldum, karşımdaki de arkadaşımdı. Susturmayı kaldırır mısınız?","etiket":"BAN_APPEAL"}
+{"konu":"Puanlama","mesaj":"Oy kullanma iznim alınmış, ekranda kural ihlali yazıyor. Neye dayanarak?","etiket":"BAN_APPEAL"}
+{"konu":"Mesajlar kapalı","mesaj":"Mesaj yazınca 'yaptırım nedeniyle kullanılamıyor' çıkıyor, süresi ne kadar?","etiket":"BAN_APPEAL"}
+{"konu":"Hesabım dondu","mesaj":"Eşim hesabımdan biriyle tartışmış, sonra hesap donduruldu. Ben yapmadım, açın lütfen.","etiket":"BAN_APPEAL"}
+{"konu":"Yanlış afiş","mesaj":"Yıldızlararası filminin sayfasında başka bir filmin afişi var.","etiket":"CONTENT"}
+{"konu":"dublaj","mesaj":"sadece Matrix ikide turkce dublaj secenegi yok digerlerinde var","etiket":"CONTENT","not":"tek film"}
+{"konu":"Yönetmen hatası","mesaj":"Filmin yönetmeni yanlış yazılmış, bilgiyi düzeltebilir misiniz?","etiket":"CONTENT"}
+{"konu":"Yeşilçam","mesaj":"Türkan Şoray filmlerini de platforma alsanız ne güzel olur.","etiket":"CONTENT","not":"film ekleme, 'olsa güzel' ama katalog"}
+{"konu":"Sezon finali","mesaj":"Dizinin son bölümü yarıda kesiliyor, 20. dakikada bitiyor. Başka bölümlerde böyle değil.","etiket":"CONTENT","not":"tek bölüm"}
+{"konu":"Konu özeti","mesaj":"Bu filmin özetinde başka bir filmin konusu anlatılıyor.","etiket":"CONTENT"}
+{"konu":"Süre yanlış","mesaj":"Film sayfasında 90 dakika yazıyor ama film 2 saat 10 dakika.","etiket":"CONTENT"}
+{"konu":"Altyazı","mesaj":"Bu dizinin 3. bölümünde altyazıda yazım hatası dolu, çeviri çok kötü.","etiket":"CONTENT"}
+{"konu":"Görüntü","mesaj":"Bir tek Inception'da görüntü ile ses uyuşmuyor, diğer filmleri izledim sorun yok.","etiket":"CONTENT","not":"tek film"}
+{"konu":"Yaş etiketi","mesaj":"Korku filmi 7+ diye işaretlenmiş, kesinlikle yanlış.","etiket":"CONTENT"}
+{"konu":"Oynatıcı","mesaj":"Tüm filmlerde ses geliyor ama görüntü siyah kalıyor.","etiket":"TECHNICAL","not":"tüm filmler"}
+{"konu":"hata","mesaj":"play e basiyorum hata 502 diyor her filmde","etiket":"TECHNICAL"}
+{"konu":"Arama","mesaj":"Arama kutusuna ne yazsam sonuç çıkmıyor, bu sabahtan beri böyle.","etiket":"TECHNICAL"}
+{"konu":"Giriş sayfası","mesaj":"Site açılıyor ama ana sayfada filmler yüklenmiyor, gri kutular görünüyor.","etiket":"TECHNICAL"}
+{"konu":"Mesaj hatası","mesaj":"Mesaj kutusu açılmıyor, sürekli yükleniyor simgesi dönüyor. Ceza falan almadım.","etiket":"TECHNICAL","not":"mesaj + hata"}
+{"konu":"Beğeni","mesaj":"Yorumları beğeniyorum, sayfa yenilenince beğeni kayboluyor.","etiket":"TECHNICAL"}
+{"konu":"Mobil","mesaj":"Android uygulaması güncellemeden sonra açılır açılmaz çöküyor.","etiket":"TECHNICAL"}
+{"konu":"Mail bildirimi","mesaj":"Yeni bölüm çıktığında gelen e-postalar artık hiç ulaşmıyor.","etiket":"TECHNICAL","not":"genel bildirim e-postası"}
+{"konu":"Liste","mesaj":"İzleme listesine film eklerken 'bir şeyler ters gitti' uyarısı çıkıyor.","etiket":"TECHNICAL"}
+{"konu":"Takılma","mesaj":"Videolar her 2 dakikada bir donuyor, internetim hızlı, başka sitelerde sorun yok.","etiket":"TECHNICAL"}
+{"konu":"Hakaret","mesaj":"Bir kullanıcı yorumumun altında aileme küfretmiş, gereğini yapın.","etiket":"COMMUNITY"}
+{"konu":"Yorumum yok","mesaj":"Yazdığım yorum kaldırılmış. Başka bir ceza almadım, sadece sebebini merak ediyorum.","etiket":"COMMUNITY","not":"kendi yorumu, ceza yok"}
+{"konu":"Bu adam","mesaj":"Şu üyeyi yasaklamanız lazım, her filme ırkçı yorum yazıyor.","etiket":"COMMUNITY","not":"yasak kelimesi ama başkası"}
+{"konu":"spoiler","mesaj":"filmin sonunu yorum basligina yazmislar lutfen kaldirin","etiket":"COMMUNITY"}
+{"konu":"Sahte ünlü","mesaj":"Ünlü bir oyuncunun adıyla açılmış hesap insanlardan para istiyor.","etiket":"COMMUNITY"}
+{"konu":"Israrlı mesaj","mesaj":"Tanımadığım biri sürekli özelden yazıyor, cevap vermiyorum ama devam ediyor.","etiket":"COMMUNITY"}
+{"konu":"Bahis","mesaj":"Sohbette reklam linkleri atan bir bot hesap var.","etiket":"COMMUNITY"}
+{"konu":"Şikâyetim","mesaj":"Geçen hafta bildirdiğim taciz içerikli mesajlar için hâlâ işlem yapılmadı.","etiket":"COMMUNITY"}
+{"konu":"Oy manipülasyonu","mesaj":"Bir grup üye sevmedikleri yönetmenin tüm filmlerine sıfır puan veriyor.","etiket":"COMMUNITY"}
+{"konu":"İncelemem","mesaj":"Uzun incelememi spoiler diye gizlemişler, içinde spoiler yok, geri açar mısınız?","etiket":"COMMUNITY"}
+{"konu":"Sıralama","mesaj":"Filmleri yayın yılına göre sıralama seçeneği eklenirse çok işime yarar.","etiket":"SUGGESTION"}
+{"konu":"Yeni arayüz","mesaj":"Yeni arayüzü çok beğendim, elinize sağlık.","etiket":"SUGGESTION"}
+{"konu":"Altyazı rengi","mesaj":"Altyazıyı sarı yapabilsek gözü daha az yorar, böyle bir seçenek düşünür müsünüz?","etiket":"SUGGESTION","not":"altyazı ama yeni özellik"}
+{"konu":"fikir","mesaj":"arkadaslarimin ne izledigini gorebilsem guzel olurdu","etiket":"SUGGESTION"}
+{"konu":"Rozet","mesaj":"Görevlerde seviye atlayınca profilde gösterilen bir rozet olsa motivasyon artar.","etiket":"SUGGESTION"}
+{"konu":"Menü","mesaj":"Menüde çok fazla seçenek var, sadeleştirilirse kullanımı kolaylaşır.","etiket":"SUGGESTION"}
+{"konu":"Mobil öneri","mesaj":"Filmleri indirip internetsiz izleyebileceğimiz bir mod getirin bence.","etiket":"SUGGESTION"}
+{"konu":"Geri bildirim","mesaj":"Oynatıcıya 10 saniye ileri sarma kısayolu çok iyi düşünülmüş, memnun kaldım.","etiket":"SUGGESTION","not":"özellik memnuniyeti"}
+{"konu":"Ban sistemi","mesaj":"Yaptırımların süresi profilde de görünse herkes için daha şeffaf olur.","etiket":"SUGGESTION","not":"ban kelimesi ama öneri"}
+{"konu":"Ödeme seçeneği","mesaj":"Havale ile ödeme seçeneği de eklenirse iyi olur.","etiket":"SUGGESTION","not":"ödeme kelimesi ama yeni özellik"}
+{"konu":"Selam","mesaj":"iyi günler","etiket":"OTHER"}
+{"konu":"Sağ olun","mesaj":"Yardımınız için çok teşekkür ederim, iyi çalışmalar.","etiket":"OTHER"}
+{"konu":"test","mesaj":"hjklö wertz","etiket":"OTHER"}
+{"konu":"İş başvurusu","mesaj":"Yazılım ekibinizde açık pozisyon var mı? CV'mi nereye göndermeliyim?","etiket":"OTHER"}
+{"konu":"Sponsorluk","mesaj":"YouTube kanalım için sizinle sponsorluk anlaşması yapmak isterim.","etiket":"OTHER"}
+{"konu":"Tez","mesaj":"Yüksek lisans tezim için dijital platformlar üzerine bir ankete katılır mısınız?","etiket":"OTHER"}
+{"konu":"Soru","mesaj":"Hangi film daha iyi sizce, Baba mı Esaretin Bedeli mi?","etiket":"OTHER","not":"film bahsi, platformla ilgisiz"}
+{"konu":"Yanıt","mesaj":"Açtığım talebe kimse dönmedi, birileri bakıyor mu?","etiket":"OTHER"}
+{"konu":"Yanlışlıkla","mesaj":"Bu talebi yanlışlıkla oluşturdum, silebilirsiniz.","etiket":"OTHER"}
+{"konu":"Adres","mesaj":"Ofisinize gelip görüşmek istiyorum, adresiniz nedir?","etiket":"OTHER"}

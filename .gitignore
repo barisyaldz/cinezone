@@ -1,0 +1,67 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Sırlar ###
+.env
+!.env.example
+
+### Yapay zeka modelleri (büyük dosyalar) ###
+ml/models/
+ml/data/lavoir-dialogues-tr/
+ml/data/hf_cache/
+
+### Frontend ###
+node_modules/
+frontend/dist/
+
+### Yerel veriler: yedekler, yüklenen görseller, filmler ###
+yedek/
+uploads/
+*.mp4
+*.mkv
+*.rar
+data/datasets/*.tsv
+
+### Uygulamanın parçası olmayan klasörler ve kişisel dosyalar ###
+USEREXPFINAL/
+black-dashboard-pro-react-v1.2.4/
+WhatsApp Image*
+runlog.txt
+
+### Python ###
+__pycache__/
+*.pyc
+
+# Eclipse çalışma alanı
+.metadata/

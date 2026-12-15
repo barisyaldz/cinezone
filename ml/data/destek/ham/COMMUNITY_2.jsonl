@@ -1,0 +1,83 @@
+{"k":"Kullanıcı şikâyeti","m":"Bir kullanıcı her filme 'en kötü film' yazıp puanını düşürüyor, filmleri izlemediği belli.","s":1}
+{"k":"Yorum","m":"Yorumumun altına yazılan cevap kişisel saldırı içeriyor, kaldırılmasını istiyorum.","s":1}
+{"k":"Kopya hesap","m":"Benim kullanıcı adıma çok benzeyen bir hesap açılmış, insanlar beni o sanıyor.","s":1}
+{"k":"Yorumum onaylanmıyor","m":"Yorumlarım 'inceleniyor' durumunda kalıyor, kimse onaylamıyor. Neden incelemeye düşüyor?","s":1}
+{"k":"İnceleme kopyalanmış","m":"Uzun süre emek verip yazdığım film incelememi biri olduğu gibi kopyalayıp kendi incelemesi gibi yayınlamış.","s":1}
+{"k":"Uygunsuz liste","m":"Bir kullanıcının oluşturduğu film listesinin açıklamasında küfür ve hakaret var.","s":1}
+{"k":"Mesaj","m":"Biri özel mesajla hesap şifremi istedi, kendini site yöneticisi olarak tanıttı.","s":1}
+{"k":"Spoiler etiketi","m":"Spoiler etiketi olmadan yazılmış yorumları nasıl bildirebilirim?","s":1}
+{"k":"Haksız şikâyet","m":"Biri tüm yorumlarımı tek tek şikâyet ediyor, birkaçı gizlendi. Bu kötüye kullanım değil mi?","s":1}
+{"k":"Bot hesaplar","m":"Takipçi listemde yüzlerce bot hesap var, aynı gün hepsi takip etti.","s":1}
+{"k":"Yorum","m":"Bir yorumda kişisel bilgilerim (telefon numaram) paylaşılmış, acil silinmesi gerekiyor.","s":1}
+{"k":"Kullanıcı","m":"Bir kullanıcı yorumlarda insanları başka bir platforma yönlendiriyor, korsan film linkleri veriyor.","s":1}
+{"k":"Yeter artık","m":"Yorum bölümünde bir grup kullanıcı farklı fikirde olan herkese saldırıyor. Kimse fikrini yazamıyor. Bu zorbalığa göz yummayın!","s":2}
+{"k":"Yorumum silindi yine","m":"Üçüncü yorumum da silindi. Hiçbir kuralı ihlal etmiyorum, sadece filmi eleştiriyorum. Kim siliyor bunları, açıklama istiyorum!","s":2}
+{"k":"Spoiler cezası","m":"Spoiler veren kullanıcılara ceza verilmiyor mu? Her yeni bölümde aynı kişiler finali yazıyor. Artık yorumları okuyamıyorum.","s":2}
+{"k":"Taciz devam ediyor","m":"Bir haftadır bildirdiğim kullanıcı hâlâ bana mesaj atıyor! Engelleme işe yaramıyor, yeni hesap açıyor. Ne zaman bir şey yapacaksınız?","s":2}
+{"k":"Sahte yorumcular","m":"Yeni çıkan filmin altındaki yorumların hepsi aynı gün açılmış hesaplardan. Reklam mı yapıyorsunuz? Bu sahte yorumları silin.","s":2}
+{"k":"Irkçı yorumlar","m":"Bir film sayfasındaki yorumlar ırkçı ifadelerle dolu ve günlerdir orada duruyor. Bu tür içeriklere nasıl izin veriyorsunuz?","s":2}
+{"k":"Kullanıcı davranışı","m":"Merhaba, bir kullanıcı benim yorumlarımı beğeniyor sonra beğeniyi geri alıyor, bunu sürekli yapıyor ve her seferinde bildirim geliyor. Rahatsız edici ama kurala aykırı mı bilmiyorum. Ne yapabilirim?","s":3}
+{"k":"Yorumum gizlendi","m":"Merhaba, yorumumun gizlendiğini gördüm. Galiba içinde başka bir filmden bahsettiğim için spoiler sanıldı. Aslında sadece karşılaştırma yapmıştım. İtiraz edebilir miyim, nasıl yapılıyor?","s":3}
+{"k":"Mesaj","m":"Merhaba, tanımadığım biri bana mesaj atıp arkadaş olmak istedi, sonra sürekli soru sormaya başladı. Çok ısrarcı ama hakaret etmiyor. Bunu bildirmeli miyim, emin değilim.","s":3}
+{"k":"Şikâyet","m":"Merhaba, bir kullanıcıyı şikâyet ettim ama şikâyet ettiğimi o kişi öğrenir mi? Biraz çekiniyorum çünkü daha önce agresif davranmıştı.","s":3}
+{"k":"Topluluk kuralları","m":"Merhaba, bir yorumda filmin yönetmenine ağır eleştiriler yazılmış. Hakaret mi eleştiri mi karar veremedim. Topluluk kurallarında bununla ilgili bir şey var mı?","s":3}
+{"k":"Taciz Bildirimi","m":"Sayın Moderasyon Ekibi,\n\nBir kullanıcının tarafıma özel mesaj yoluyla ısrarlı ve rahatsız edici iletiler gönderdiğini bildiririm. Engelleme işlemine rağmen farklı hesaplar üzerinden iletişim kurmaya devam etmektedir. Gereğinin yapılmasını rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Yorum Kaldırma Kararına İtiraz","m":"Sayın Yetkili,\n\nBir filme ilişkin yazdığım eleştirel yorum, şikâyet üzerine kaldırılmıştır. Yorumumun topluluk kurallarına uygun olduğunu düşünüyorum. Kararın yeniden değerlendirilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Telif İhlali","m":"Sayın İlgili,\n\nPlatformunuzda yayımladığım bir film incelemesinin başka bir kullanıcı tarafından izinsiz olarak kopyalandığını tespit ettim. İçeriğin kaldırılmasını talep ederim.\n\nSaygılarımla,\nMert","s":4}
+{"k":"Kişisel Bilgilerin İfşası","m":"Sayın Moderasyon Birimi,\n\nBir kullanıcının yorumlarda tarafıma ait kişisel bilgileri paylaştığını tespit ettim. İlgili içeriklerin acilen kaldırılmasını rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Bot Hesap Bildirimi","m":"Merhaba,\n\nSitenizde otomatik olarak yorum yazan bot hesapların bulunduğunu düşünüyorum. Örnek hesap adlarını iletebilirim. İncelenmesini rica ederim.\n\nİyi çalışmalar.","s":4}
+{"k":"yorum","m":"yorumumun altına biri dalga geçer gibi cevap yazmış silebilirmisiniz","s":5}
+{"k":"spoiler","m":"tartışma bölümünde finali yazmışlar bi bakın","s":5}
+{"k":"kullanıcı","m":"bi kullanıcı herkese hakaret ediyo neden banlamıyosunuz","s":5}
+{"k":"mesaj","m":"mesajla bana reklam atıyolar sürekli farklı hesaplardan","s":5}
+{"k":"şikayet","m":"şikayet ettiğim yorum hala orda 1 hafta oldu","s":5}
+{"k":"sahte","m":"ünlü bi yönetmen gibi davranan hesap var sahte olduğu belli","s":5}
+{"k":"yorumum","m":"yorumum spam diye işaretlenmiş ama tek yorum yazdım","s":5}
+{"k":"Spoiler","m":"Merhaba, bugün tatildeyim ve akşamları otelde dizi izliyorum. Sitenize girdim ve en üstteki yorumda dizinin sezon finali anlatılmış. Henüz o bölüme gelmemiştim. Yorumu kaldırabilir misiniz?","s":6}
+{"k":"Hakaret","m":"Selam, bugün çok güzel bir gün geçirdim, parkta yürüyüş yaptım. Eve gelince sitenize girdim ve bir kullanıcının yorumuma 'aptal' diye cevap yazdığını gördüm. Bu tür davranışlara izin verilmemeli.","s":6}
+{"k":"Yorum silinmesi","m":"Merhaba, bu hafta sonu ailecek bir belgesel izledik ve çok beğendik. Hakkında detaylı bir yorum yazdım ama yorumum silinmiş. Belgeselle ilgili bir web sitesine link vermiştim, sebebi o olabilir mi?","s":6}
+{"k":"Mesaj","m":"Merhaba, bugün yeni işime başladım, heyecanlıydım. Akşam mesajlarımı kontrol ederken bir kullanıcının bana tehditkâr bir mesaj attığını gördüm. Ekran görüntüsünü aldım, ne yapmam gerekiyor?","s":6}
+{"k":"Sahte yorum","m":"Merhaba, bugün hava çok sıcaktı, evde klima altında film izledim. Bir filmin yorumlarına baktım, çoğu aynı kalıpta yazılmış övgüler. Bunlar bot olabilir mi?","s":6}
+{"k":"kullanıcı şikayeti","m":"merhaba bi kullanıcı sürekli yorumlarıma saldırıyo, ben bişey yapmadım ona. engellesem de yorumlarda karşıma çıkıyo","s":7}
+{"k":"yorum silindi","m":"slm benim yorumumu silmişsiniz ama altındaki hakaret eden kişinin yorumu duruyo, bu nasıl iş","s":7}
+{"k":"spoyler","m":"biri bütün yeni filmlerin altına sonunu yazıyo, hemde spoyler etiketi koymadan","s":7}
+{"k":"mesaj","m":"bi kullanıcı bana ısrarla mesaj atıyo engelleyince yeni hesap açıp yazıyo, ne yapmam lazım","s":7}
+{"k":"sahte hesap","m":"benim kullanıcı adımın aynısını bi harf değiştirip almışlar, benim gibi yorum yazıyolar","s":7}
+{"k":"şikayet","m":"şikayet ettim ama cevap gelmedi, şikayetler okunuyomu","s":7}
+{"k":"Kullanıcı şikâyeti","m":"Merhaba,\n- Kullanıcı: sinema_eleştirmeni_x\n- Davranış: spoiler + hakaret\n- Tarih: son 3 gün\n- Etkilenen: birçok kullanıcı\nHesabın incelenmesini rica ederim.","s":8}
+{"k":"Yorum itirazı","m":"Merhaba,\n• Yorumum gizlendi\n• Gerekçe: 'uygunsuz dil'\n• Yorumda küfür yok\n• Sadece 'berbat film' yazdım\nYorumun tekrar görünür yapılmasını istiyorum.","s":8}
+{"k":"Spam","m":"Merhaba,\n1) Mesaj kutuma her gün spam geliyor\n2) Hepsi farklı hesaplardan\n3) İçerik: indirim kodu satışı\nBu hesapların kapatılmasını rica ederim.","s":8}
+{"k":"Taciz","m":"Merhaba,\n- Bir kullanıcı profil fotoğrafımı yorumlarda alay konusu yapıyor\n- Arkadaşlarını da dahil ediyor\n- 1 haftadır devam ediyor\nGereğinin yapılmasını rica ederim.","s":8}
+{"k":"Sahte hesaplar","m":"Merhaba,\n• 10+ hesap aynı gün açılmış\n• Hepsi aynı filme 10 puan vermiş\n• Hepsi aynı yorumu yazmış\nPuan manipülasyonu var.","s":8}
+{"k":"Kullanici sikayeti","m":"Merhaba, bir kullanici yorumlarda surekli kufur ediyor. Sikayet ettim ama hala aktif.","s":9}
+{"k":"Spoiler","m":"selam yorumlarda dizinin sonunu yazan biri var, spoiler etiketi yok","s":9}
+{"k":"Yorumum silindi","m":"Merhaba, yorumumu silmissiniz. Hakaret yoktu, sadece filmi elestirdim.","s":9}
+{"k":"Mesaj tacizi","m":"biri bana rahatsiz edici mesajlar atiyor, engelledim ama yeni hesapla devam ediyor","s":9}
+{"k":"Bot hesaplar","m":"Merhaba, bazi filmlere bot hesaplar toplu puan veriyor, incelemenizi rica ederim.","s":9}
+{"k":"Sahte hesap","m":"benim fotografimi kullanan bir hesap var, kapatir misiniz","s":9}
+{"k":"Bir kullanıcının taciz davranışları","m":"Merhaba, sitenizde aktif bir kadın kullanıcıyım ve özellikle romantik filmler hakkında yorumlar yazıyorum. Son bir aydır bir kullanıcı yorumlarımın altına cinsiyetçi ve aşağılayıcı ifadeler yazıyor, bazen de özel mesajla benzer şeyler gönderiyor. Onu engelledim ama yorumlarımın altına yazmaya devam ediyor, çünkü engelleme sadece mesajları kapsıyor sanırım. Bu kullanıcının davranışlarının incelenmesini ve gerekli yaptırımın uygulanmasını rica ediyorum.","s":10}
+{"k":"Silinen incelemem","m":"Merhaba, yaklaşık iki saat uğraşarak bir film hakkında detaylı bir inceleme yazdım. Filmin teknik yönlerini, oyunculukları ve senaryoyu tek tek ele aldım, spoiler vermemeye de özen gösterdim. İnceleme yayınlandıktan bir gün sonra silindi ve bana sadece 'topluluk kurallarına aykırı' diye kısa bir bildirim geldi. Hangi kuralı ihlal ettiğimi bilmek ve incelememin geri getirilmesini talep etmek istiyorum.","s":10}
+{"k":"Yorumlarda dolandırıcılık","m":"Merhaba, son zamanlarda popüler filmlerin yorumlarında 'ücretsiz premium üyelik' vaat eden yorumlar görüyorum. Linke tıklayan birkaç arkadaşım hesap bilgilerini girmiş ve hesapları çalınmış. Bu yorumlar resmi hesaptan gibi görünecek şekilde yazılmış. Kullanıcıların zarar görmemesi için bu yorumların kaldırılmasını ve yazan hesapların kapatılmasını rica ediyorum.","s":10}
+{"k":"Haksız şikâyet kampanyası","m":"Merhaba, bir film hakkında popüler görüşe aykırı bir yorum yazdım. Yorumum çok tartışıldı ve bir grup kullanıcı sosyal medyada beni şikâyet etmek için çağrı yaptı. Ertesi gün yorumum yüzlerce şikâyet aldığı için otomatik olarak gizlendi. Yorumumda hakaret yok, sadece farklı bir görüş var. Yorumumun incelenmesini ve tekrar yayınlanmasını rica ediyorum.","s":10}
+{"k":"Kullanıcı engelleme sistemi","m":"Merhaba, bir kullanıcıyla yaşadığım tartışmadan sonra onu engelledim. Ancak hâlâ benim yorumlarımı görebiliyor ve altına cevap yazabiliyor, ben de bildirim alıyorum. Ayrıca profilimi de görebiliyor. Engellediğim kişinin benimle hiçbir şekilde etkileşime girememesini istiyorum. Bu kullanıcının bana yazdığı son mesajlar da rahatsız edici, incelenmesini rica ederim.","s":10}
+{"k":"Yorum","m":"Biri yorumumu ekran görüntüsü alıp alay ederek paylaşıyor.","s":1}
+{"k":"Kullanıcı","m":"Bir kullanıcı film sayfalarında siyasi propaganda yapıyor.","s":1}
+{"k":"Mesaj","m":"Bir kullanıcı bana virüslü olduğunu düşündüğüm bir link gönderdi.","s":1}
+{"k":"Şikâyet","m":"Şikâyet ettiğim yorum için 'ihlal yok' dendi ama açıkça küfür var.","s":1}
+{"k":"Liste","m":"Benim oluşturduğum film listesini biri kopyalayıp kendi listesi gibi paylaşmış.","s":1}
+{"k":"Rezalet","m":"Bir filmin yorum bölümü pornografik spam ile dolmuş. Çocuklar da bu siteyi kullanıyor, acil temizleyin!","s":2}
+{"k":"Yorum kuralları","m":"Benim yorumum siliniyor ama bana küfür eden kişinin yorumu duruyor. Moderasyonda çifte standart var.","s":2}
+{"k":"Bir kullanıcı","m":"Merhaba, bir kullanıcı benim yorumlarımın altına sürekli kendi filmlerini tanıtıyor. Kendisi yönetmenmiş galiba. Bu reklam sayılır mı bilmiyorum ama rahatsız edici. Ne yapabilirim?","s":3}
+{"k":"Şikâyet Talebi","m":"Sayın Moderasyon Ekibi,\n\nBir kullanıcının çok sayıda film sayfasında yanıltıcı bilgiler içeren yorumlar paylaştığını bildirmek isterim. İncelenmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"yorum","m":"yorumuma gelen cevaplarda hakaret var silermisiniz","s":5}
+{"k":"kullanıcı","m":"bi kullanıcı başkasının fotoğrafını profil resmi yapmış o kişiyi tanıyorum","s":5}
+{"k":"Spoiler","m":"Merhaba, bugün işten çıkınca otobüste sitenize girdim. Popüler bir dizinin yorumlarında biri ana karakterin öldüğünü yazmış. Henüz izlemediğim bir bölümdü, çok üzüldüm. Lütfen bu yorumu kaldırın.","s":6}
+{"k":"yorum gizlendi","m":"yorumum gizlenmiş ama kimse şikayet etmemiş bence, otomatik mi gizlendi acaba","s":7}
+{"k":"Kullanıcı şikâyeti","m":"Merhaba,\n- Kullanıcı: anonim hesap\n- İçerik: yorumlarda kişisel bilgilerim\n- Aciliyet: yüksek\nİçeriğin kaldırılmasını rica ederim.","s":8}
+{"k":"Yorum","m":"Merhaba, yorumum spoiler oldugu gerekcesiyle silindi ama spoiler etiketini koymustum. Geri yukleyebilir misiniz?","s":9}
+{"k":"Toplulukta zorbalık","m":"Merhaba, sitenizin forumlarında ve yorum bölümlerinde yeni üyelere karşı bir zorbalık kültürü oluştuğunu düşünüyorum. Yeni üye olan arkadaşım ilk yorumunu yazdığında bir grup eski kullanıcı onu 'cahil' diye aşağıladı ve yorumuna toplu olumsuz oy verdi. Arkadaşım siteyi kullanmayı bıraktı. Bu kullanıcıların davranışlarının incelenmesini rica ediyorum.","s":10}
+{"k":"Yorum","m":"Yorumumun altına yazılan cevapta bana özel bir lakap takılmış ve alay ediliyor.","s":1}
+{"k":"Mesaj","m":"Bana gelen bir mesajda başka bir kullanıcının kişisel fotoğrafları vardı, rahatsız oldum.","s":1}
+{"k":"Kullanıcı","m":"Bir kullanıcı yaşının 12 olduğunu yazıyor ve yetişkinlerle mesajlaşıyor, endişelendim.","s":1}
+{"k":"Şikâyet","m":"Bir kullanıcının yorumu yalan bilgi içeriyor ve diğer kullanıcıları yanıltıyor.","s":1}
+{"k":"Yorum","m":"Yorumum yanlışlıkla spam filtresine takılmış olabilir, yayınlanmadı.","s":1}

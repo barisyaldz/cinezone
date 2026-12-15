@@ -1,0 +1,54 @@
+# Test profili.
+#
+# Amaç: testlerin çalışan bir PostgreSQL, SMTP sunucusu veya TMDB anahtarı
+# gerektirmemesi. "mvn test" her makinede, ağsız çalışır.
+#
+# H2 PostgreSQL uyumluluk modunda: üretimdeki TEXT kolonları, LEAST/GREATEST
+# gibi ifadeler ve "ADD COLUMN IF NOT EXISTS" burada da geçerli olur.
+spring:
+  datasource:
+    url: jdbc:h2:mem:justwatch_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+
+  sql:
+    init:
+      mode: never
+
+  flyway:
+    enabled: false
+
+  mail:
+    host: localhost
+    port: 3025
+    username: test
+    password: test
+
+app:
+  base-url: http://localhost:8084
+  frontend-url: http://localhost:3000
+  # Testte üretim varsayılanına düşülmesin diye açıkça veriyoruz.
+  superadmin:
+    email: superadmin@test.local
+    password: test-only-not-a-real-secret
+  jwt:
+    secret: "test0123456789abcdef0123456789abcdef0123456789abcdef0123456789ab"
+    access-token-ttl-ms: 7200000
+
+tmdb:
+  api-key: "test-key"
+  base-url: "http://localhost:0/tmdb"
+
+logging:
+  level:
+    org.hibernate.SQL: warn

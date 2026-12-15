@@ -1,0 +1,80 @@
+{"konu": "selam", "mesaj": "Fatura bilgisine nasıl ulasabılırım", "etiket": "PAYMENT", "not": "DB'deki gerçek talep"}
+{"konu": "Ödeme sayfası çöktü", "mesaj": "Ödeme sayfasında hata aldım, sayfa kapandı ama bankadan 149 TL çekildi mesajı geldi.", "etiket": "PAYMENT", "not": "teknik hata + para -> PAYMENT"}
+{"konu": "Banlandım ama abonelik", "mesaj": "Hesabım banlı olduğu için kullanamadığım günlerin abonelik ücretini iade eder misiniz? Banın kendisine itirazım yok.", "etiket": "PAYMENT", "not": "ban var ama istenen iade"}
+{"konu": "hesabı sildim", "mesaj": "hesabımı silmiştim ama kart bilgim kalmış, bu ay yine para çekilmiş", "etiket": "PAYMENT", "not": "hesap silme + çekim"}
+{"konu": "premium", "mesaj": "4K izlemek için premiuma geçtim ama hiçbir filmde 4K seçeneği yok. Paranın karşılığını alamıyorum, standarda dönüp farkı istiyorum.", "etiket": "PAYMENT", "not": "kalite şikâyeti ama istek iade"}
+{"konu": "Kupon", "mesaj": "Arkadaşımın davet kodunu kullandım, ikimize de 1 ay bedava denmişti, bana yansımadı.", "etiket": "PAYMENT"}
+{"konu": "Abonelik", "mesaj": "Aboneligim kac gun sonra yenilenecek, kartim degisti de", "etiket": "PAYMENT"}
+{"konu": "Paket", "mesaj": "Aile paketinde kaç profil açabiliyoruz ve ek profil ücretli mi?", "etiket": "PAYMENT"}
+{"konu": "Bankadan bildirim", "mesaj": "Size ait olduğunu düşündüğüm yurt dışı kaynaklı bir çekim var kartımda, ben yurt dışında değilim.", "etiket": "PAYMENT"}
+{"konu": "İade", "mesaj": "Dün akşam film açılmadığı için aboneliği iptal ettim, bugünkü çekimi geri alabilir miyim?", "etiket": "PAYMENT", "not": "teknik sorun bahsi ama istek iade"}
+{"konu": "Giriş yapamıyorum", "mesaj": "Şifremi doğru yazıyorum, giriş yapınca 'hesabınız askıya alındı' yazıyor ve bir geri sayım çıkıyor.", "etiket": "BAN_APPEAL", "not": "giriş sorunu gibi ama ban"}
+{"konu": "Hesabım", "mesaj": "Hesabım çalınmıştı, geri aldım ama o sırada biri benim adıma küfürlü yorum yazmış ve yorum yasağı almışım. Yasağı kaldırın.", "etiket": "BAN_APPEAL", "not": "hesap güvenliği bahsi ama istek yasağın kaldırılması"}
+{"konu": "Mesaj atamıyorum", "mesaj": "Mesaj kutusunda 'bu özellik hesabınız için kısıtlandı' yazıyor. Kimseyi rahatsız etmedim.", "etiket": "BAN_APPEAL", "not": "kısıtlandı -> BAN_APPEAL"}
+{"konu": "yorumlarım", "mesaj": "yorum yazınca 'yorum yapma hakkınız 12 gün boyunca kapalı' diyo, ne yaptım ki", "etiket": "BAN_APPEAL"}
+{"konu": "Siteye giremiyorum", "mesaj": "Siteyi açınca 403 ve altında 'IP adresiniz yasaklanmıştır' yazıyor.", "etiket": "BAN_APPEAL", "not": "hata kodu var ama IP banı"}
+{"konu": "Misafir olarak yazıyorum", "mesaj": "Giriş yapamadığım için misafir formundan yazıyorum, kalıcı kapatma kararının tekrar incelenmesini istiyorum.", "etiket": "BAN_APPEAL"}
+{"konu": "Puan veremiyorum", "mesaj": "Puan vermeye çalışınca 'şüpheli etkinlik nedeniyle puanlama yetkiniz kaldırıldı' uyarısı çıkıyor.", "etiket": "BAN_APPEAL", "not": "puan veremiyorum ama yaptırım"}
+{"konu": "Ceza", "mesaj": "Spoiler yüzünden 3 gün ceza aldım, kabul ediyorum ama süre bitti hâlâ yorum yazamıyorum.", "etiket": "BAN_APPEAL"}
+{"konu": "ban", "mesaj": "kardesim benim hesabimdan yazmis, ben degilim, bani kaldirin", "etiket": "BAN_APPEAL"}
+{"konu": "Hesap durumu", "mesaj": "Profilimde 'kısıtlı hesap' rozeti var, ne zaman kalkacak?", "etiket": "BAN_APPEAL"}
+{"konu": "Hesabım ele geçirildi", "mesaj": "Biri hesabıma girip benim adıma yorumlar yazıyor ve e-postamı değiştirmeye çalışmış. Hesabımı güvenceye alın.", "etiket": "ACCOUNT", "not": "yorum bahsi ama güvenlik -> ACCOUNT"}
+{"konu": "Kod gelmiyor", "mesaj": "Giriş yaparken e-postaya gelen doğrulama kodu hiç gelmiyor, yarım saattir bekliyorum.", "etiket": "ACCOUNT", "not": "e-posta gelmiyor ama hesap süreci"}
+{"konu": "Profil fotoğrafı", "mesaj": "Profil fotoğrafımı değiştiriyorum, kaydet diyorum, sayfayı yenileyince eskisi geri geliyor.", "etiket": "ACCOUNT", "not": "kural 8: kendi profili"}
+{"konu": "Verilerim", "mesaj": "KVKK kapsamında hesabımdaki izleme geçmişi ve yorumlarımın bir kopyasını istiyorum.", "etiket": "ACCOUNT"}
+{"konu": "hesap", "mesaj": "hesabımı silmek istiyorum ama aboneliğim de var, önce onu mu iptal etmem lazım", "etiket": "ACCOUNT", "not": "asıl istek hesap silme"}
+{"konu": "E-posta", "mesaj": "Hesabimdaki e-postayi is mailimden kisisel mailime almak istiyorum", "etiket": "ACCOUNT"}
+{"konu": "Giriş", "mesaj": "Google ile girince farklı, boş bir hesap açılıyor; eski hesabım e-posta ile açılmıştı.", "etiket": "ACCOUNT"}
+{"konu": "Oturumlar", "mesaj": "Okul bilgisayarında açık unuttum, her yerden çıkış yapmak istiyorum.", "etiket": "ACCOUNT"}
+{"konu": "Kullanıcı adı", "mesaj": "Kullanıcı adımda eski lakabım var, utanıyorum, değiştirebilir miyim?", "etiket": "ACCOUNT"}
+{"konu": "Şüpheli e-posta", "mesaj": "Sizden geldiğini sandığım bir maildeki linke şifremi girdim, sahte site çıktı. Ne yapmalıyım?", "etiket": "ACCOUNT"}
+{"konu": "Altyazı kayık", "mesaj": "Sadece Gladyatör filminde altyazılar 4 saniye geriden geliyor, diğer filmlerde sorun yok.", "etiket": "CONTENT", "not": "tek film -> CONTENT"}
+{"konu": "Altyazı hiç çıkmıyor", "mesaj": "Hangi filmi açarsam açayım altyazı seçince ekranda altyazı görünmüyor.", "etiket": "TECHNICAL", "not": "tüm filmler -> TECHNICAL"}
+{"konu": "Film ekleyin", "mesaj": "Çağan Irmak'ın eski filmlerinden hiçbiri yok, kataloğunuza katabilir misiniz?", "etiket": "CONTENT", "not": "film isteği -> CONTENT (öneri değil)"}
+{"konu": "Bölüm", "mesaj": "9. bölüme tıklayınca 8. bölüm açılıyor, bölüm adı doğru ama video yanlış.", "etiket": "CONTENT"}
+{"konu": "ses yok", "mesaj": "sadece bu belgeselde ses yok, diğer her şey normal", "etiket": "CONTENT"}
+{"konu": "Yaş sınırı", "mesaj": "Çocuk profilinde 16+ bir film çıktı, sınıflandırma yanlış.", "etiket": "CONTENT"}
+{"konu": "Puan", "mesaj": "Bir filmin IMDb puanı sayfada 3.1 görünüyor, gerçekte 8 civarı.", "etiket": "CONTENT"}
+{"konu": "Fragman", "mesaj": "Dune sayfasındaki fragman başka bir filmin fragmanı.", "etiket": "CONTENT"}
+{"konu": "Dizi", "mesaj": "Dördüncü sezon yayınlanalı bir ay oldu, sizde hâlâ üçüncü sezonda kalmış. Eklenme tarihi belli mi?", "etiket": "CONTENT"}
+{"konu": "Oyuncu", "mesaj": "Oyuncu kadrosunda başrol oyuncusunun fotoğrafı yerine başka biri var.", "etiket": "CONTENT"}
+{"konu": "Video açılmıyor", "mesaj": "Dünden beri hiçbir video açılmıyor, oynatıcı dönüp duruyor.", "etiket": "TECHNICAL"}
+{"konu": "Mesaj gitmiyor", "mesaj": "Mesaj gönderiyorum, 'gönderilemedi, tekrar deneyin' diyor. Kısıtlama falan yok hesabımda.", "etiket": "TECHNICAL", "not": "kural 9: hata -> TECHNICAL"}
+{"konu": "Yorum gönderemiyorum", "mesaj": "Yorum gönder butonuna basınca sayfa donuyor, yorum gitmiyor.", "etiket": "TECHNICAL", "not": "yorum bahsi ama buton hatası"}
+{"konu": "Bildirimler", "mesaj": "Zil simgesine bir haftadır hiçbir uyarı düşmüyor, eskiden her yeni bölümde düşüyordu.", "etiket": "TECHNICAL", "not": "kural 5"}
+{"konu": "Uygulama", "mesaj": "TV uygulaması açılışta kapanıyor, telefonda sorun yok.", "etiket": "TECHNICAL"}
+{"konu": "Karanlık mod bozuk", "mesaj": "Karanlık modu açınca yazılar okunmuyor, siyah üstüne siyah yazı.", "etiket": "TECHNICAL", "not": "özellik var ama bozuk -> TECHNICAL"}
+{"konu": "yavas", "mesaj": "site aksamlari cok yavas aciliyor, sayfalar 30 saniye", "etiket": "TECHNICAL"}
+{"konu": "İzleme geçmişi", "mesaj": "İzlediğim filmler geçmişe kaydedilmiyor, her şey boş görünüyor.", "etiket": "TECHNICAL"}
+{"konu": "Başkasının profili", "mesaj": "Diğer kullanıcıların profil sayfalarına tıklayınca boş sayfa geliyor.", "etiket": "TECHNICAL", "not": "kural 8: başkasının profili"}
+{"konu": "Hata kodu", "mesaj": "Film başlatırken hata 1003 alıyorum.", "etiket": "TECHNICAL"}
+{"konu": "Yorumum silindi", "mesaj": "Eleştirel yorumum silinmiş, hesabıma herhangi bir ceza gelmedi ama yorumun neden silindiğini öğrenmek istiyorum.", "etiket": "COMMUNITY", "not": "kural 1: ceza yok -> COMMUNITY"}
+{"konu": "Mesajla rahatsız ediliyorum", "mesaj": "Bir kullanıcı bana her gün mesaj atıyor, engelleyince yeni hesap açıyor.", "etiket": "COMMUNITY", "not": "kural 9"}
+{"konu": "Banlansın", "mesaj": "Spoiler veren şu kullanıcı neden hâlâ banlanmadı? Her bölüme finali yazıyor.", "etiket": "COMMUNITY", "not": "ban kelimesi var ama başkası"}
+{"konu": "Sahte hesap", "mesaj": "Benim fotoğrafımla açılmış bir profil var, insanlar beni o sanıyor.", "etiket": "COMMUNITY"}
+{"konu": "Puan saldırısı", "mesaj": "Yeni açılmış onlarca hesap aynı filme 1 puan veriyor, organize oldukları belli.", "etiket": "COMMUNITY"}
+{"konu": "şikayet", "mesaj": "şikayet ettiğim küfürlü yorum hala yerinde duruyo", "etiket": "COMMUNITY"}
+{"konu": "Yorumum gizlendi", "mesaj": "Yorumum çok şikâyet aldığı için otomatik gizlenmiş, içinde hakaret yok, tekrar açın.", "etiket": "COMMUNITY"}
+{"konu": "Spam", "mesaj": "Yorumlarda bahis sitesi linki paylaşan hesaplar çoğaldı.", "etiket": "COMMUNITY"}
+{"konu": "Çocuğuma mesaj", "mesaj": "13 yaşındaki oğluma yetişkin bir kullanıcı fotoğraf istediğini yazmış, acil inceleyin.", "etiket": "COMMUNITY"}
+{"konu": "Kopya inceleme", "mesaj": "Yazdığım incelemeyi biri birebir kopyalayıp kendi adıyla paylaşmış.", "etiket": "COMMUNITY"}
+{"konu": "Karanlık mod", "mesaj": "Beyaz arka plan geceleri çok parlak kalıyor, koyu bir tema seçeneği gelse harika olur.", "etiket": "SUGGESTION", "not": "istek, bozukluk değil"}
+{"konu": "Liste özelliği", "mesaj": "İzleme listemi birden fazla klasöre ayırabilsem çok iyi olurdu.", "etiket": "SUGGESTION"}
+{"konu": "Tasarım", "mesaj": "Yeni ana sayfa güzel olmuş ama eski menü düzeni daha pratikti, seçenek olarak geri getirin.", "etiket": "SUGGESTION", "not": "kural 11: şikâyet+öneri, istek tasarım"}
+{"konu": "Altyazı ayarı", "mesaj": "Altyazı boyutunu ve rengini değiştirebileceğimiz bir ayar eklenmesini öneriyorum.", "etiket": "SUGGESTION", "not": "altyazı bahsi ama yeni özellik"}
+{"konu": "teşekkür ve fikir", "mesaj": "görev sistemi çok eğlenceli olmuş, arkadaşlarla ortak görev de gelse süper olur", "etiket": "SUGGESTION"}
+{"konu": "Watch party", "mesaj": "Uzaktaki arkadaşlarla aynı anda film izleyebileceğimiz bir özellik isterim.", "etiket": "SUGGESTION"}
+{"konu": "Öneri sistemi", "mesaj": "Önerilerde 'bunu gösterme' butonu olsa öneriler daha isabetli olurdu.", "etiket": "SUGGESTION"}
+{"konu": "Memnuniyet", "mesaj": "İstatistik sayfasındaki grafikler şahane olmuş, ekibi tebrik ederim.", "etiket": "SUGGESTION", "not": "kural 10: özellik memnuniyeti"}
+{"konu": "oneri", "mesaj": "filmleri sureye gore filtreleyebilsek iyi olurdu", "etiket": "SUGGESTION"}
+{"konu": "Uygulama", "mesaj": "Mobil uygulamaya uyku zamanlayıcısı eklerseniz çok sevinirim.", "etiket": "SUGGESTION"}
+{"konu": "Teşekkürler", "mesaj": "Sorunum çözüldü, ilgilenen arkadaşa teşekkürler.", "etiket": "OTHER", "not": "kural 10: düz teşekkür"}
+{"konu": "Merhaba", "mesaj": "merhaba", "etiket": "OTHER"}
+{"konu": "Staj", "mesaj": "Bilgisayar mühendisliği öğrencisiyim, yaz stajı için başvuru alıyor musunuz?", "etiket": "OTHER"}
+{"konu": "Reklam", "mesaj": "Sitenizde banner reklam vermek istiyoruz, medya kitinizi gönderir misiniz?", "etiket": "OTHER"}
+{"konu": "Film önerisi", "mesaj": "Bu akşam ne izlesem, bana bir film önerir misiniz?", "etiket": "OTHER", "not": "film bahsi ama platformla ilgisiz istek"}
+{"konu": "Cevap yok", "mesaj": "Talebime günlerdir cevap verilmedi, destek ekibi nerede?", "etiket": "OTHER"}
+{"konu": "deneme", "mesaj": "qwerty", "etiket": "OTHER"}
+{"konu": "Bilgi", "mesaj": "Şirketinizin merkezi hangi şehirde?", "etiket": "OTHER"}
+{"konu": "Ödev", "mesaj": "Girişimcilik ödevim için şirketinizin kuruluş hikâyesini anlatır mısınız?", "etiket": "OTHER"}
+{"konu": "Yanlış gönderim", "mesaj": "Bu talebi kardeşim deneme amaçlı açtı, kapatabilirsiniz.", "etiket": "OTHER"}

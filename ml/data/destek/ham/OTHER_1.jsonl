@@ -1,0 +1,85 @@
+{"k":"Merhaba","m":"Merhaba, iyi günler.","s":1}
+{"k":"Teşekkürler","m":"Sorunum çözüldü, ilginiz için teşekkür ederim.","s":1}
+{"k":"Test","m":"test test deneme","s":1}
+{"k":"İş başvurusu","m":"Şirketinizde yazılım geliştirici olarak çalışmak istiyorum. Özgeçmişimi nereye gönderebilirim?","s":1}
+{"k":"Reklam teklifi","m":"Markamızın sitenizde reklam vermesi için fiyat bilgisi alabilir miyiz?","s":1}
+{"k":"Staj","m":"Üniversite öğrencisiyim, yaz stajı imkânınız var mı?","s":1}
+{"k":"Basın","m":"Bir haber sitesi için platformunuzla ilgili röportaj yapmak istiyoruz. Basın sorumlunuza nasıl ulaşabilirim?","s":1}
+{"k":"Ödev","m":"Film analizi ödevim var, bana bir filmin karakter analizini yazar mısınız?","s":1}
+{"k":"Telefon numarası","m":"Sizi arayabileceğim bir telefon numarası var mı?","s":1}
+{"k":"Adres","m":"Şirketinizin ofis adresi neresi?","s":1}
+{"k":"Ne zaman cevap","m":"Destek talebine genelde kaç saatte cevap veriyorsunuz?","s":1}
+{"k":"Selam","m":"selamlar nasılsınız","s":1}
+{"k":"İş birliği","m":"Film festivali düzenliyoruz, sponsorluk konusunda görüşmek isteriz.","s":1}
+{"k":"Tamam","m":"Tamam, anladım. Teşekkürler.","s":1}
+{"k":"Hâlâ cevap yok","m":"Üç gündür bir cevap bekliyorum! Destek ekibi var mı yok mu? Biri yazsın artık.","s":2}
+{"k":"Muhatap istiyorum","m":"Otomatik mesajlardan bıktım! Gerçek bir insanla konuşmak istiyorum. Yöneticiniz kim?","s":2}
+{"k":"Bu ne hizmet","m":"Talebimi kapatmışsınız ama hiçbir şey yapmadınız. Neden talep kapatıldı? Bu nasıl bir destek?","s":2}
+{"k":"Yanlış yere yazdım","m":"Sizin site değilmiş aradığım, başka bir film sitesini arıyordum. Bu ne karışıklık, isimler neden bu kadar benziyor!","s":2}
+{"k":"Cevaplar çok geç","m":"Her talebe ancak iki üç gün sonra cevap geliyor. Bu kadar yavaş bir destek ekibi olur mu? Daha fazla personel alın!","s":2}
+{"k":"Merhaba","m":"Merhaba, buraya ilk kez yazıyorum, aslında ne soracağımı tam bilmiyorum. Sitenizi yeni keşfettim. Destek bölümü ne için kullanılıyor, her şeyi sorabilir miyim?","s":3}
+{"k":"Soru","m":"Merhaba, bu destek formuna yazdığım mesajlar nereye gidiyor? E-posta mı alacağım, yoksa siteden mi takip edeceğim? Biraz kafam karıştı, daha önce hiç destek talebi açmadım.","s":3}
+{"k":"Bilgi","m":"Merhaba, bir film sitesi kurmayı düşünüyorum ve sizin siteniz çok ilham verici. Hangi teknolojileri kullandığınızı paylaşabilir misiniz? Belki uygunsuz bir soru oldu, kusura bakmayın.","s":3}
+{"k":"Kimsiniz","m":"Merhaba, arkadaşım bana bu siteyi önerdi ama ne olduğunu tam anlayamadım. Film izleme sitesi mi, film tanıtım sitesi mi? Kısaca anlatabilir misiniz?","s":3}
+{"k":"Talep","m":"Merhaba, daha önce bir talep açmıştım ama numarasını hatırlamıyorum. Hangi konuda açtığımı da tam hatırlamıyorum aslında. Önceki taleplerimi nereden görebilirim?","s":3}
+{"k":"İş Birliği Teklifi","m":"Sayın Yetkili,\n\nFilm yapım şirketimiz adına platformunuzla bir iş birliği yapma imkânını görüşmek istiyoruz. Uygun bir tarihte toplantı ayarlanmasını rica ederiz.\n\nSaygılarımızla.","s":4}
+{"k":"Akademik Araştırma","m":"Sayın İlgili,\n\nÜniversitemizde yürüttüğümüz dijital medya tüketimi konulu araştırma kapsamında, platformunuzla ilgili anonim istatistiklere erişim talep ediyoruz.\n\nSaygılarımla,\nDoç. Dr. Ayten","s":4}
+{"k":"Tedarikçi Başvurusu","m":"Merhaba,\n\nAltyazı ve çeviri hizmetleri sunan firmamızın platformunuza hizmet verebilmesi için tedarikçi başvuru sürecinizi öğrenmek istiyoruz.\n\nİyi çalışmalar dileriz.","s":4}
+{"k":"Teşekkür","m":"Sayın Destek Ekibi,\n\nGeçen hafta yaşadığım sorunun hızla çözülmesi için gösterdiğiniz ilgiye teşekkür ederim.\n\nSaygılarımla.","s":4}
+{"k":"Etkinlik Daveti","m":"Sayın Yetkili,\n\nDüzenleyeceğimiz dijital yayıncılık panelinde konuşmacı olarak şirketinizden bir temsilciyi ağırlamak isteriz. Detaylar için dönüşünüzü rica ederiz.\n\nSaygılarımızla.","s":4}
+{"k":"selam","m":"selam bi şey sorcam","s":5}
+{"k":"teşekkür","m":"tamamdır çözüldü sağolun","s":5}
+{"k":"iş","m":"sizde iş var mı müşteri temsilcisi falan","s":5}
+{"k":"deneme","m":"asdasd","s":5}
+{"k":"soru","m":"siz hangi şehirdesiniz","s":5}
+{"k":"merhaba","m":"merhaba orda kimse var mı","s":5}
+{"k":"film önerisi","m":"bu akşam ne izlesem bi şey önersenize","s":5}
+{"k":"Merhaba","m":"Merhaba, bugün hava çok güzel, yürüyüşe çıktım ve aklıma sizin siteniz geldi. Sadece selam vermek istedim, uzun zamandır kullanıyorum.","s":6}
+{"k":"Teşekkür","m":"Selam, bugün işte zor bir gün geçirdim ama akşam destek ekibinizden gelen cevapla sorunum çözüldü. Moralim düzeldi, teşekkür ederim.","s":6}
+{"k":"İş başvurusu","m":"Merhaba, geçen ay mezun oldum, iş arıyorum. Sitenizi çok seviyorum, sizinle çalışmak harika olurdu. İçerik editörlüğü için açık pozisyon var mı?","s":6}
+{"k":"Soru","m":"Merhaba, bugün kızımın okulunda kariyer günü vardı, film sektörünü sordu. Sizin gibi bir platformda hangi meslekler var, ona anlatabilmek için merak ettim.","s":6}
+{"k":"Tavsiye","m":"Selam, bu akşam arkadaşlarım geliyor, pizza söyledik. Siz olsanız hangi filmi izlerdiniz? Kişisel önerinizi merak ettim.","s":6}
+{"k":"selam","m":"merhba nasılsınız iyimisiniz, bişey soracaktım ama unuttum sonra yazarım","s":7}
+{"k":"teşekürler","m":"sorunum çözüldü çok teşekürler hızlı döndüğünüz için","s":7}
+{"k":"is basvurusu","m":"slm sizde çalışmak istiyorum cv mi yollamam lazım nereye","s":7}
+{"k":"soru","m":"siz netflixin şirketimisiniz yoksa ayrı bi şirketmi","s":7}
+{"k":"deneme","m":"bu form çalışıyomu diye deniyorum","s":7}
+{"k":"film soru","m":"geçen gün sinemada izlediğim filmin adı neydi hatırlamıyorum bi kız vardı ağlıyodu","s":7}
+{"k":"İş birliği","m":"Merhaba,\n- Firma: dijital pazarlama ajansı\n- Teklif: sosyal medya yönetimi\n- Bütçe: görüşülebilir\nİlgilenirseniz dönüş yapın.","s":8}
+{"k":"Sorular","m":"Merhaba,\n1) Şirketiniz nerede?\n2) Kaç kişi çalışıyor?\n3) Ne zaman kuruldunuz?\nÖdevim için soruyorum.","s":8}
+{"k":"Başvuru","m":"Merhaba,\n• Pozisyon: stajyer\n• Bölüm: bilgisayar mühendisliği\n• Sınıf: 3\nStaj başvurusu yapmak istiyorum.","s":8}
+{"k":"Teşekkür","m":"Merhaba,\n- Sorun: çözüldü\n- Süre: 1 gün\n- Memnuniyet: çok iyi\nTeşekkürler, talebi kapatabilirsiniz.","s":8}
+{"k":"Reklam","m":"Merhaba,\n• Ürün: kulaklık\n• Hedef kitle: film severler\n• İstek: banner reklam\nFiyat teklifi bekliyoruz.","s":8}
+{"k":"Merhaba","m":"Merhaba, iyi aksamlar. Sadece selam vermek istedim.","s":9}
+{"k":"Tesekkurler","m":"sorunum cozuldu, tesekkur ederim","s":9}
+{"k":"Is basvurusu","m":"Merhaba, sirketinizde acik pozisyon var mi? Ozgecmisimi gondermek istiyorum.","s":9}
+{"k":"Soru","m":"selam siz hangi ulkede hizmet veriyorsunuz","s":9}
+{"k":"Deneme","m":"deneme mesaji lutfen dikkate almayin","s":9}
+{"k":"Is birligi","m":"Merhaba, YouTube kanalimda sitenizi tanitmak istiyorum, is birligi yapabilir miyiz?","s":9}
+{"k":"Kariyer sorusu","m":"Merhaba, lise son sınıf öğrencisiyim ve ileride film platformlarında çalışmak istiyorum. Sitenizi uzun süredir kullanıyorum ve çok beğeniyorum. Bu sektörde çalışmak için hangi bölümü okumam gerektiği, şirketinizde hangi alanlarda çalışan olduğu ve stajyer alıp almadığınız konusunda bilgi verebilir misiniz? Belki saçma bir soru ama destek dışında kime soracağımı bilemedim.","s":10}
+{"k":"Uzun bir teşekkür","m":"Merhaba, geçen ay yaşadığım bir sorun için sizinle yazışmıştım ve destek ekibinizden bir arkadaş çok sabırlı bir şekilde bana yardımcı oldu. O dönem ailevi sebeplerle zor günler geçiriyordum ve film izlemek bana iyi geliyordu. Sorunun çözülmesi beni çok mutlu etti. Bu mesajı sadece teşekkür etmek için yazıyorum, ilgilenen arkadaşa da iletirseniz sevinirim. Herhangi bir talebim yok.","s":10}
+{"k":"Belgesel projesi","m":"Merhaba, iletişim fakültesinde okuyorum ve bitirme projesi olarak dijital platformların sinema izleme alışkanlıklarını nasıl değiştirdiğine dair kısa bir belgesel hazırlıyorum. Sizin platformunuzdan bir yetkiliyle kısa bir görüşme yapabilir miyim? Görüşme yaklaşık 20 dakika sürer ve online yapılabilir. Uygun olursanız iletişim bilgilerimi paylaşabilirim.","s":10}
+{"k":"Sitenizi nasıl buldum","m":"Merhaba, aslında bir sorunum yok. Sitenizi geçen hafta bir arkadaşımın önerisiyle keşfettim ve o günden beri neredeyse her akşam bir film izliyorum. Eşimle film zevklerimiz çok farklı ama sizin sayesinde ortak noktalar bulduk. Bu mesajı sadece sitenizi ne kadar sevdiğimi söylemek için yazıyorum. Kolay gelsin.","s":10}
+{"k":"Ortaklık teklifi","m":"Merhaba, şehrimizde bağımsız bir sinema salonu işletiyoruz ve dijital platformlarla iş birliği yapmanın yollarını arıyoruz. Örneğin üyelerinize sinemamızda özel gösterim indirimleri sunabiliriz, siz de sitenizde etkinliklerimizi duyurabilirsiniz. Böyle bir iş birliğine açık mısınız? Uygun bir yetkiliyle görüşmek isteriz.","s":10}
+{"k":"Selam","m":"İyi akşamlar, kolay gelsin.","s":1}
+{"k":"Soru","m":"Destek ekibi hafta sonu çalışıyor mu?","s":1}
+{"k":"Teşekkür","m":"Hızlı dönüşünüz için teşekkürler, talebi kapatabilirsiniz.","s":1}
+{"k":"Bilgi","m":"Siteniz hangi yıl kuruldu?","s":1}
+{"k":"Anlamsız","m":"...","s":1}
+{"k":"Soru","m":"Sizinle e-posta üzerinden iletişime geçebilir miyim?","s":1}
+{"k":"Ne zaman","m":"Talebime bir haftadır cevap yok. Bu kadar beklemek normal mi?","s":2}
+{"k":"Şikâyet","m":"Destek ekibinizden gelen cevap çok kaba ve ilgisizdi. Bu üslupla müşteriye mi cevap verilir?","s":2}
+{"k":"Soru","m":"Merhaba, yanlış kategoride talep açtım galiba. Kategori değiştirebiliyor muyum, yoksa yeni talep mi açmam gerekiyor? Asıl sorunumu da yeni talepte yazarım.","s":3}
+{"k":"Bilgi Talebi","m":"Sayın Yetkili,\n\nŞirketinizin vergi numarası ve ticari unvan bilgilerini tedarikçi kaydı için talep ediyoruz.\n\nSaygılarımızla.","s":4}
+{"k":"merhaba","m":"merhaba ben yeniyim","s":5}
+{"k":"soru","m":"sizin instagram hesabınız var mı","s":5}
+{"k":"Selam","m":"Merhaba, bugün yeni bir kitaba başladım, film uyarlaması varmış. Ama asıl yazma sebebim sadece sitenizi sevdiğimi söylemek. İyi çalışmalar.","s":6}
+{"k":"sorum var","m":"merhba sizin destek ekibine nasıl ulaşılıyo telefonla, burası mı tek yol","s":7}
+{"k":"Bilgi","m":"Merhaba,\n- Şirket merkezi?\n- Çalışma saatleri?\n- İletişim e-postası?\nÖğrenebilir miyim?","s":8}
+{"k":"Selam","m":"selam, kolay gelsin. bir sorunum yok sadece tesekkur etmek istedim","s":9}
+{"k":"Veri bilimi stajı","m":"Merhaba, istatistik bölümünde okuyorum ve öneri sistemleri üzerine çalışıyorum. Sitenizin öneri sisteminden çok etkilendim. Veri bilimi ekibinizde staj imkânı olup olmadığını öğrenmek istiyorum. Varsa başvuru sürecini ve gerekli belgeleri paylaşabilir misiniz?","s":10}
+{"k":"Soru","m":"Bu formu doldururken kategori seçmek zorunlu mu?","s":1}
+{"k":"Selam","m":"Selam, sadece formun çalışıp çalışmadığını kontrol ediyorum.","s":1}
+{"k":"Teşekkür","m":"Önceki talebimle ilgilenen arkadaşa teşekkürler.","s":1}
+{"k":"Bilgi","m":"Mobil uygulamanızı hangi şirket geliştiriyor?","s":1}
+{"k":"Soru","m":"Destek talebimi nasıl kapatabilirim? Artık ihtiyacım yok.","s":1}

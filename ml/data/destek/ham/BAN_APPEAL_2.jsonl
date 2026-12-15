@@ -1,0 +1,82 @@
+{"k":"Ban itirazı","m":"Yorumumda küfür yoktu, otomatik filtre yanlış algıladı. Banı kaldırın lütfen.","s":1}
+{"k":"Askı süresi","m":"Hesabım 24 saat askıya alınmış, neden?","s":1}
+{"k":"Kalıcı kapatma","m":"Hesabım kalıcı kapatıldı. Hangi ihlal nedeniyle olduğunu öğrenmek istiyorum.","s":1}
+{"k":"Mesaj yasağı","m":"Mesaj yasağımı kaldırabilir misiniz? Arkadaşlarımla iletişim kuramıyorum.","s":1}
+{"k":"IP yasağı","m":"İnternet sağlayıcım IP'mi değiştirmiş, eski IP başkasına ait olabilir. Banlı görünüyorum.","s":1}
+{"k":"Haksız ceza","m":"Moderatör kişisel nedenlerle beni banladı. Başka bir moderatör incelesin.","s":1}
+{"k":"Ceza süresi bitti","m":"Ban süresi bitti ama hesabım hâlâ kısıtlı görünüyor.","s":1}
+{"k":"Ban sebebi","m":"Ban sebebi olarak 'sahte hesap' yazıyor, gerçek kişiyim, kimlik gösterebilirim.","s":1}
+{"k":"Yorum engeli","m":"Sadece bir film sayfasında yorum yapamıyorum, diğerlerinde yapabiliyorum. Bana özel bir yasak mı var?","s":1}
+{"k":"Hesap banı","m":"Banlandım, aboneliğimi iptal edip para iadesi mi almalıyım yoksa ban kalkacak mı?","s":1}
+{"k":"Kısıtlama","m":"Hesabım 'gözetim altında' etiketi almış, yorumlarım onaydan geçiyor. Bu ne zaman kalkacak?","s":1}
+{"k":"İtiraz durumu","m":"Bir hafta önce ban itirazında bulundum, hâlâ cevap yok. Durum nedir?","s":1}
+{"k":"Bıktım","m":"İkinci kez haksız yere banlandım! İlkinde de yanlışlık olduğunu kabul etmiştiniz. Şimdi yine aynı şey. Moderatörleriniz ne yaptığını bilmiyor mu?","s":2}
+{"k":"Kanıt gösterin","m":"Beni taciz ile suçlayıp banlamışsınız. Hangi mesaj? Kime? Kanıt gösterin, yoksa banı derhal kaldırın.","s":2}
+{"k":"Sansür","m":"Film hakkında olumsuz eleştiri yaptım diye yorum yasağı verdiniz. Bu sansür! Eleştiri hakkımı elimden alamazsınız, yasağı kaldırın.","s":2}
+{"k":"Bekliyorum","m":"Ban itirazım 10 gündür cevapsız. Siz cevap verene kadar ban süresi bitecek zaten. Ciddiye alın artık.","s":2}
+{"k":"Bütün okul banlandı","m":"Okulun internetinden siteye giremiyoruz, IP banı var. Yüzlerce öğrenciyi bir kişi yüzünden cezalandırıyorsunuz. Engeli kaldırın.","s":2}
+{"k":"Ceza","m":"Kalıcı ban vermek için tek bir yorum yeterli mi? Önceki hiçbir ihlalim yok. Kararınızı kabul etmiyorum.","s":2}
+{"k":"Hesap durumu","m":"Merhaba, profilimde kırmızı bir uyarı var, 'hesabınız kısıtlandı' diyor ama detay yok. Bir şey mi yaptım acaba? Geçen hafta birkaç kullanıcıyı şikâyet etmiştim, onlar mı beni şikâyet etti, bilmiyorum.","s":3}
+{"k":"Giriş yapamıyorum, ban mı","m":"Merhaba, giriş yapmaya çalışınca 'erişiminiz geçici olarak kısıtlandı' gibi bir şey yazıyor. Bu şifre hatası mı yoksa ban mı, anlayamadım. Şifremi doğru girdiğime eminim.","s":3}
+{"k":"Ceza","m":"Merhaba, bir yorumum silinmiş ve aynı gün mesaj gönderme hakkım da kısıtlanmış. İkisi bağlantılı mı bilmiyorum. Kısıtlamanın ne kadar süreceğini ve itiraz edip edemeyeceğimi öğrenebilir miyim?","s":3}
+{"k":"Ban","m":"Merhaba, kardeşim benim bilgisayarımdan kendi hesabına girip bir şeyler yazmış, sonra hem onun hem benim hesabım banlanmış galiba. Benim hesabımın bununla ne ilgisi var, anlamadım. Ne yapmalıyım?","s":3}
+{"k":"Uyarı puanı","m":"Merhaba, hesabımda 2 uyarı puanı görünüyor. Kaç puanda ban geliyor, bu puanlar siliniyor mu, itiraz edebilir miyim? Kuralları tam bilmiyorum açıkçası.","s":3}
+{"k":"Erişim Yasağının Kaldırılması Talebi","m":"Sayın Moderasyon Birimi,\n\nHesabıma 'nefret söylemi' gerekçesiyle kalıcı yasak getirilmiştir. Söz konusu yorumumun bağlamından koparılarak değerlendirildiğini düşünüyorum. Yorumun tamamının incelenmesini ve kararın yeniden değerlendirilmesini talep ederim.\n\nSaygılarımla,\nSelim","s":4}
+{"k":"Mesaj Kısıtlamasına İtiraz","m":"Sayın Yetkili,\n\nHesabıma mesaj gönderme kısıtlaması uygulandığını görmekteyim. Herhangi bir kullanıcıya istenmeyen mesaj gönderdiğimi düşünmüyorum. Kısıtlamanın gerekçesinin tarafıma bildirilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Kurum IP Engeli","m":"Sayın İlgili,\n\nKütüphanemizin ortak internet ağından sitenize erişim engellenmiştir. Kullanıcılarımızın mağdur olmaması için engelin kaldırılmasını veya bu konuda bilgilendirme yapılmasını rica ederiz.\n\nİyi çalışmalar.","s":4}
+{"k":"Süreli Yasak Hakkında","m":"Merhaba,\n\nHesabıma uygulanan 7 günlük yasağın süresi dolmuş olmasına rağmen erişimim hâlâ kısıtlıdır. Yasağın sistemden kaldırılmasını rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"İtiraz Başvurusu","m":"Sayın Moderasyon Ekibi,\n\nİlk itirazım herhangi bir gerekçe belirtilmeden reddedilmiştir. Kararın üst bir yetkili tarafından incelenmesini talep ediyorum.\n\nSaygılarımla.","s":4}
+{"k":"ban","m":"neden banlandım hiç bişey yazmadım ki","s":5}
+{"k":"hesap","m":"hesabım askıda yazıyo kaç gün sürer","s":5}
+{"k":"yasak","m":"yorum yasağı kalksın artık 2 hafta oldu","s":5}
+{"k":"ip","m":"yurttan giremiyoz ip engellenmiş herkes için","s":5}
+{"k":"ban itirazı","m":"misafir destek formundan yazıyorum banlıyım hesabıma bakın","s":5}
+{"k":"kısıtlama","m":"hesabımda kısıtlama var mesaj atamıyorum yorum yapamıyorum","s":5}
+{"k":"kalıcı ban","m":"kalıcı ban yedim yeni hesap açsam o da mı banlanır","s":5}
+{"k":"Ban","m":"Merhaba, bugün iş yerinde terfi aldım, kutlamak için akşam film izleyecektim. Hesabımın askıya alındığını görünce moralim bozuldu. Herhangi bir uyarı almadım. Neden askıya alındığını öğrenebilir miyim?","s":6}
+{"k":"IP banı","m":"Selam, yeni bir eve taşındık, internet daha dün bağlandı. Siteye girmeye çalışınca IP adresimin yasaklı olduğu yazıyor. Önceki kiracı yüzünden olabilir mi? Ben hiçbir şey yapmadım.","s":6}
+{"k":"Yorum yasağı","m":"Merhaba, dün gece yeni çıkan filmi sinemada izledim, çok heyecanlanıp hemen yorum yazdım. Galiba biraz fazla detay vermişim ve yorum yasağı aldım. Spoiler etiketini kullanmam gerektiğini öğrendim. Yasağı kısaltabilir misiniz?","s":6}
+{"k":"Hesap kapatıldı","m":"Merhaba, bugün köpeğimi veterinere götürdüm, aşı günüydü. Döndüğümde hesabımın kalıcı olarak kapatıldığını gördüm. Yıllardır kullanıyorum, birkaç kez tartışmaya girmiş olabilirim ama kalıcı ban çok ağır.","s":6}
+{"k":"Mesaj yasağı","m":"Merhaba, okulda proje teslimi vardı, çok yoruldum. Eve gelince arkadaşlarıma mesaj atmak istedim ama mesaj gönderme yasağım varmış. Ne zaman ve neden verildi bilmiyorum.","s":6}
+{"k":"ban kaldırma","m":"merhaba, hesabım spam yaptı diye banlandı ama ben sadece filmlerin altına bende izledim yazdım, spam bu mu","s":7}
+{"k":"hesabım banlı","m":"hesabım banlı gözüküyo 3 gündür, süresi yazmıyo. kalıcımı geçicimi anlamadım","s":7}
+{"k":"ip engel","m":"slm ip adresime engel gelmiş, telefonda mobil veriyle giriyorum oluyo, evde olmuyo. kaldırırmısınız","s":7}
+{"k":"yasak itirazı","m":"yorum yasağına itiraz ediyorum, yorumumda hakaret yoktu sadece filmi beğenmedim dedim","s":7}
+{"k":"ban","m":"çocuğum hesabımdan küfürlü yorum yazmış, hesabım banlandı. özür dilerim bi daha olmıcak açarmısınız","s":7}
+{"k":"İtiraz","m":"Merhaba,\n- Yaptırım: 30 gün yorum yasağı\n- Gerekçe: spoiler\n- Benim görüşüm: yorumum fragmanda zaten gösterilen bir sahne hakkındaydı\nYasağın kaldırılmasını talep ediyorum.","s":8}
+{"k":"Hesap banı","m":"Merhaba,\n• Kalıcı ban aldım\n• Gerekçe: 'çoklu hesap'\n• Tek hesabım var\n• Aynı evde kardeşimin de hesabı var\nLütfen tekrar inceleyin.","s":8}
+{"k":"IP engeli","m":"Merhaba,\n1) Ev internetinden giriş: engelli\n2) Mobil veriden giriş: sorunsuz\n3) Hesabımda ban yok\nIP engelinin sebebini öğrenmek istiyorum.","s":8}
+{"k":"Kısıtlama","m":"Merhaba,\n- Mesaj gönderme: kapalı\n- Yorum yazma: kapalı\n- İzleme: açık\nBu kısıtlamalar neden var, ne zaman kalkacak?","s":8}
+{"k":"Ban süresi","m":"Merhaba,\n• Ban başlangıcı: 1 Kasım\n• Süre: 7 gün\n• Bugün: 10 Kasım\n• Durum: hâlâ banlı\nBanın kaldırılmasını rica ederim.","s":8}
+{"k":"Haksiz ban","m":"Merhaba, hesabim haksiz yere banlandi. Hangi yorum yuzunden oldugunu gosterebilir misiniz?","s":9}
+{"k":"IP yasagi","m":"selam evde ip yasagi var, siteye giremiyoruz. kaldirabilir misiniz","s":9}
+{"k":"Yorum yasagi","m":"yorum yasagim ne zaman bitecek? suresi yazmiyor","s":9}
+{"k":"Ban itirazi","m":"Merhaba, ban itirazim reddedildi ama gerekce yazilmamis. Tekrar incelenmesini istiyorum.","s":9}
+{"k":"Hesap kapatildi","m":"Merhaba, hesabim kalici olarak kapatildi. Ilk ihlalim, uyari verilmesi gerekmez miydi?","s":9}
+{"k":"Mesaj kisitlamasi","m":"mesaj kisitlamam var, sadece arkadasima film linki attim. spam degildi","s":9}
+{"k":"Banlanma sürecine dair itirazım","m":"Merhaba, geçen hafta bir kullanıcının yorumunu şikâyet etmiştim çünkü bir filmin finalini açıkça yazmıştı. Ertesi gün o kullanıcı bana özel mesajla hakaret etti, ben de ona sert bir cevap verdim. Bugün mesaj gönderme yetkimin kalıcı olarak kaldırıldığını gördüm. Hakaret eden ve ilk saldıran oydu, ben sadece kendimi savundum. Mesaj geçmişinin tamamını incelerseniz durumu göreceksiniz. Kısıtlamanın kaldırılmasını ya da en azından süreli hale getirilmesini rica ediyorum.","s":10}
+{"k":"Yanlış tespit edilen VPN","m":"Merhaba, yaşadığım bölgede internet altyapısı zayıf olduğu için uydu interneti kullanıyorum. Bu interneti kullanan herkes aynı IP havuzunu paylaşıyor. Dün sitenize girmeye çalışınca 'IP adresiniz kötüye kullanım nedeniyle engellendi' uyarısı aldım. Ben kötüye kullanım yapmadım, muhtemelen aynı IP'yi kullanan başka biri yaptı. Hesabım temiz, hiç uyarı almadım. Lütfen hesabım için bir istisna tanımlayın ya da engeli kaldırın.","s":10}
+{"k":"Hesabımın kapatılması","m":"Merhaba, dün hesabım kalıcı olarak kapatıldı. Bana gelen e-postada 'puanlama manipülasyonu' yazıyordu. Bir film kulübü yönetiyorum ve kulüp üyelerimiz izlediğimiz filmleri aynı akşam puanlıyor. Bu organize bir manipülasyon değil, sadece aynı filmi birlikte izliyoruz. Diğer üyelerin hesapları da kapatılmış. Durumu açıklamak ve hesaplarımızın açılmasını talep etmek istiyorum.","s":10}
+{"k":"Ban sonrası verilerim","m":"Merhaba, hesabım iki hafta önce kalıcı olarak banlandı ve itirazım reddedildi. Kararı kabul etmekte zorlanıyorum çünkü sadece bir yorumda bir oyuncuyu eleştirmiştim ve bunun nefret söylemi olarak değerlendirildiğini düşünüyorum. Yeniden incelenmesini bir kez daha talep ediyorum. Eğer karar değişmeyecekse, izleme listemi ve puanlarımı dışa aktarabileceğim bir yol var mı?","s":10}
+{"k":"Ban ve abonelik","m":"Merhaba, premium abonesiyim ve dün hesabım 14 gün süreyle askıya alındı. Gerekçe olarak bir yorumumdaki küfür gösterilmiş. O yorumu yazan kişi benim değil, hesabımı kullanan yeğenimdi. Kendisiyle konuştum, şifremi değiştirdim. Banın kaldırılmasını istiyorum, zira ödediğim abonelik süresi boşa gidiyor.","s":10}
+{"k":"Ban itirazı","m":"Banım haksız. Lütfen konuşma geçmişime bakın.","s":1}
+{"k":"Ceza","m":"Kısıtlama kararını ne zaman tekrar inceleyebilirsiniz?","s":1}
+{"k":"IP","m":"IP adresim yasaklı görünüyor, hesabım ise aktif. Bu nasıl oluyor?","s":1}
+{"k":"Askı","m":"Hesabım askıya alındığı için siteye giremiyorum, itiraz formuna ulaşamıyorum.","s":1}
+{"k":"Yasak","m":"İnceleme yazma özelliğim kapatılmış, açıklama yok.","s":1}
+{"k":"Haksızlık","m":"Bir kullanıcı toplu şikâyet kampanyası başlattı ve hesabım otomatik banlandı. Hiçbir şey yapmadım! Sisteminiz kötüye kullanılıyor, banı kaldırın.","s":2}
+{"k":"Cevap verin","m":"Ban itirazı için üçüncü kez yazıyorum. Ya kanıt gösterin ya banı kaldırın.","s":2}
+{"k":"Kısıtlama","m":"Merhaba, mesaj gönderdiğimde 'yeni hesaplar için mesaj sınırı' diye bir uyarı alıyorum. Bu bir ceza mı, yoksa herkes için mi geçerli? Hesabım iki aylık bu arada.","s":3}
+{"k":"Yaptırım İtirazı","m":"Sayın Yetkili,\n\nHesabıma uygulanan yaptırımın kaldırılması için itirazda bulunuyorum. Gerekli açıklamaları yapmaya hazırım.\n\nSaygılarımla.","s":4}
+{"k":"ban","m":"ban yedim ama hangi filme yorum yazdığımı bile hatırlamıyorum","s":5}
+{"k":"engel","m":"siteye girerken erişim engellendi diyo hesaba girmeden önce","s":5}
+{"k":"Ban","m":"Merhaba, bugün anneannemin doğum günüydü, hep birlikte eski bir film izlemek istedik. Ama hesabım banlanmış. Lütfen bir bakın, ailecek izleyecektik.","s":6}
+{"k":"askı","m":"hesabım askıya alındı mail geldi ama sebebi yazmıyo, sebebini ögrenebilirmiyim","s":7}
+{"k":"Yasak","m":"Merhaba,\n- Puan verme: yasaklı\n- Gerekçe: 'şüpheli oylama'\n- Gerçek: tüm filmleri gerçekten izledim\nYasağın kaldırılmasını isterim.","s":8}
+{"k":"Ban","m":"Merhaba, hesabim 3 gun banlandi, sure bitince otomatik acilacak mi yoksa sizin acmaniz mi gerekiyor?","s":9}
+{"k":"Banın etkisi","m":"Merhaba, iki ay önce aldığım süreli ban kalktı ama profilimde hâlâ 'daha önce yaptırım almış kullanıcı' rozeti görünüyor ve yorumlarım onaya düşüyor. Ban süresini doldurdum, artık normal bir kullanıcı gibi davranılmasını istiyorum. Bu işaretin kaldırılmasını rica ediyorum.","s":10}
+{"k":"Ban","m":"Hesabımın neden banlandığını açıklayan bir e-posta gönderir misiniz?","s":1}
+{"k":"Yasak kararı","m":"Yorum yasağı verilmeden önce bana neden uyarı gönderilmedi?","s":1}
+{"k":"Banlı hesap","m":"Banlı hesabımdan çıkış yapamıyorum, sürekli ban sayfasına yönlendiriyor.","s":1}
+{"k":"Kısıtlama","m":"Kısıtlamamın kaldırılması için ne yapmam gerekiyor?","s":1}
+{"k":"IP","m":"IP banını kaldırmanız için IP adresimi göndermem gerekir mi?","s":1}

@@ -1,0 +1,80 @@
+server:
+  port: 8084
+  # JSON yanıtları sıkıştırılır. Film akışı ve canlı bağlantı (SSE) bu türlerin dışındadır.
+  compression:
+    enabled: true
+    mime-types: application/json,text/html,text/vtt
+    min-response-size: 2048
+
+spring:
+  # Sırlar bu dosyada TUTULMAZ. Ortam değişkeninden ya da proje kökündeki
+  # .env dosyasından okunur (.env git'e girmez, şablonu .env.example).
+  # Gerçek ortam değişkeni .env'deki değeri ezer.
+  config:
+    import: optional:file:.env[.properties]
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/justwatch}
+    username: ${DB_USERNAME:jwuser}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    # İstek süresince DB bağlantısını açık tutmaz. Entity'lerde lazy ilişki
+    # olmadığı için güvenli; havuzdaki bağlantı servis katmanı bitince bırakılır.
+    open-in-view: false
+    # Sorguları görmek için: SHOW_SQL=true (her istek konsola yazıldığı için yavaşlatır).
+    show-sql: ${SHOW_SQL:false}
+    properties:
+      hibernate:
+        format_sql: true
+    defer-datasource-initialization: true
+
+  sql:
+    init:
+      mode: never
+      continue-on-error: true
+
+  flyway:
+    enabled: false
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          # Varsayılan sonsuz bekleme; SMTP takılırsa istek de takılmasın.
+          connectiontimeout: 10000
+          timeout: 10000
+          writetimeout: 10000
+
+app:
+  # E-postadaki bağlantılar ve ban sayacı görseli bu adresten açılır. Gmail görselleri kendi
+  # sunucularından çeker, localhost'a ulaşamaz: denemek için tünel adresi verin (.env: APP_BASE_URL).
+  base-url: ${APP_BASE_URL:http://localhost:8084}
+  frontend-url: http://localhost:3000
+  superadmin:
+    email: ${SUPERADMIN_EMAIL:admin@example.com}
+    password: ${SUPERADMIN_PASSWORD:}
+  jwt:
+    secret: ${JWT_SECRET}
+    access-token-ttl-ms: 604800000
+  # Yönetici girişinde e-posta kodu. exempt-domain yalnız ".test" ile biten yerel deneme hesapları içindir.
+  two-factor:
+    enabled: ${TWO_FACTOR_ENABLED:true}
+    exempt-domain: ${TWO_FACTOR_EXEMPT_DOMAIN:}
+  # Yönetmen, oyuncu ve Türkçe ad bilgisini arka planda TMDB'den tamamlar.
+  video-extras:
+    backfill: ${VIDEO_EXTRAS_BACKFILL:true}
+
+tmdb:
+  api-key: ${TMDB_API_KEY}
+  base-url: "https://api.themoviedb.org/3"

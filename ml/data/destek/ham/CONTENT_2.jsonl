@@ -1,0 +1,83 @@
+{"k":"Görüntü ters","m":"Bir filmin görüntüsü ayna gibi ters çevrilmiş, yazılar ters okunuyor.","s":1}
+{"k":"Ses dengesi","m":"Bir dizide müzik çok yüksek, diyaloglar duyulmuyor. Sadece bu dizide böyle.","s":1}
+{"k":"Film ekleme","m":"Christopher Nolan'ın filmlerinden sadece ikisi var. Diğerlerini de ekleyecek misiniz?","s":1}
+{"k":"Film özeti","m":"Bir filmin özetinde yanlış karakter isimleri kullanılmış.","s":1}
+{"k":"Bölüm tekrarı","m":"Dizinin 7. ve 8. bölümü aynı video, 8. bölüm yüklenmemiş.","s":1}
+{"k":"Fragman","m":"Fragman sitede yok ama film sayfasında 'fragmanı izle' butonu var.","s":1}
+{"k":"Yapım bilgisi","m":"Film sayfasında yapım ülkesi yanlış yazıyor.","s":1}
+{"k":"Ödül bilgisi","m":"Filmin aldığı Oscar ödülleri sayfada eksik gösterilmiş.","s":1}
+{"k":"İçerik uyarısı","m":"Filmde yoğun şiddet sahneleri var ama içerik uyarısı eklenmemiş.","s":1}
+{"k":"Dizi isteği","m":"Breaking Bad'in son sezonunu eklemeyi düşünüyor musunuz?","s":1}
+{"k":"Altyazı yazı tipi","m":"Bir filmin altyazısında Türkçe karakterler bozuk çıkıyor, ş ve ğ yerine garip işaretler var.","s":1}
+{"k":"Film yarım","m":"Film tam ortasında bitiyor, ikinci yarısı yüklenmemiş.","s":1}
+{"k":"İnanılmaz","m":"Çocuk filmi diye açtığım filmde uygunsuz sahneler vardı! Yaş sınırı 'genel izleyici' yazıyordu. Ya kategoriyi düzeltin ya filmi kaldırın.","s":2}
+{"k":"Sürekli eksik","m":"Her yeni bölüm en az bir hafta geç geliyor ve bazen hiç gelmiyor. Dizinin son üç bölümü yok. Neden abone olduk o zaman?","s":2}
+{"k":"Altyazı çevirisi","m":"Altyazıyı çeviri programına mı yaptırdınız? Cümlelerin hiçbiri anlamlı değil. Filmi izlemek imkânsız, düzgün altyazı ekleyin.","s":2}
+{"k":"Yanlış film","m":"Arama sonucunda çıkan film ile açılan film farklı! Poster bir film, video başka film. Bu kadar dikkatsizlik olur mu?","s":2}
+{"k":"Kaldırılan film","m":"Sırf yarım kalmış diye izleme listemde tuttuğum film habersizce kaldırıldı. En azından önceden bir duyuru yapın, film geri gelsin.","s":2}
+{"k":"Puan","m":"Bir filmin puanı 2.1 gösteriyor ama yorumların hepsi olumlu. Puan hesaplaması bu filmde bozuk, düzeltin.","s":2}
+{"k":"Bölüm sorunu","m":"Merhaba, bir dizinin bölümünü izlerken yarısında başka bir dizinin bölümüne geçti gibi oldu. Belki ben otomatik oynatmada bir şeye bastım ama bölüm süresi de garip görünüyor. Bölüm dosyası mı karışık?","s":3}
+{"k":"Film bilgileri","m":"Merhaba, bir filmin sayfasında iki farklı yönetmen adı görünüyor. Belki ortak yönetmenlik vardır diye düşündüm ama araştırdığımda sadece biri çıkıyor. Hangisi doğru, kontrol edebilir misiniz?","s":3}
+{"k":"Ses seçenekleri","m":"Merhaba, film açıklamasında 'Türkçe dublaj ve altyazı' yazıyor ama ben sadece altyazı seçeneğini görebiliyorum. Ses seçeneklerini başka bir yerden mi açıyorum, yoksa dublaj mı yok?","s":3}
+{"k":"Dizi","m":"Merhaba, bir dizinin sezonlarını izlemeye başladım ama 2. sezonun ilk bölümünde bambaşka karakterler var. Belki spin-off dizisi yanlışlıkla eklenmiştir? Emin olamadım, internette baktım ama karar veremedim.","s":3}
+{"k":"Film arama","m":"Merhaba, bir filmin Türkçe adıyla arattığımda bulamıyorum ama orijinal adıyla bulunuyor. Türkçe adı sistemde mi yok yoksa başka bir adla mı kayıtlı? Diğer kullanıcılar da zorlanıyor olabilir.","s":3}
+{"k":"Altyazı Senkronizasyon Sorunu","m":"Sayın Yetkili,\n\nPlatformunuzda yer alan bir dizinin 3. sezonunda tüm bölümlerdeki altyazıların görüntüyle senkronize olmadığını bildirmek isterim. Sorunun giderilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"İçerik Ekleme Talebi","m":"Merhaba,\n\nKataloğunuza Akira Kurosawa filmlerinin eklenmesini talep ediyorum. Sinema öğrencileri için oldukça değerli olan bu eserlerin platformunuzda yer alması büyük katkı sağlayacaktır.\n\nSaygılarımla,\nEce","s":4}
+{"k":"Hatalı İçerik Bildirimi","m":"Sayın İçerik Ekibi,\n\nBir film sayfasındaki oyuncu kadrosunun farklı bir yapıma ait olduğunu tespit ettim. Bilgilerin kontrol edilerek düzeltilmesini arz ederim.\n\nSaygılarımla.","s":4}
+{"k":"Dublaj Kalitesi","m":"Merhaba,\n\nBir animasyon filminin Türkçe dublajında ses seviyesinin çok düşük olduğunu, orijinal ses kanalına göre belirgin farklılık bulunduğunu belirtmek isterim. İncelenmesini rica ederim.\n\nİyi çalışmalar.","s":4}
+{"k":"Eksik Bölümler","m":"Sayın Yetkili,\n\nTakip ettiğim dizinin son iki bölümü kataloğa eklenmemiştir. Eklenme tarihine ilişkin bilgi verilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"film","m":"godfather 3 yok sadece ilk ikisi var","s":5}
+{"k":"altyazı","m":"altyazılar çok küçük ve sadece bu dizide böyle diğerleri normal boyut","s":5}
+{"k":"bölüm","m":"dizinin 1. bölümü açılınca 2. bölüm geliyo","s":5}
+{"k":"yanlış","m":"oyuncunun yaşı yanlış yazılmış 20 yaşında yazıyo 50 yaşında adam","s":5}
+{"k":"ses","m":"filmin ortasında ses gidiyo 10 dakika sessiz sonra geri geliyo","s":5}
+{"k":"film isteği","m":"anime ekliyor musunuz hiç anime yok neredeyse","s":5}
+{"k":"poster","m":"filmin posterinde sonundaki sahne var spoiler oluyo","s":5}
+{"k":"Film sayfası","m":"Merhaba, bugün eşimle evlilik yıl dönümümüzü kutladık ve ilk birlikte izlediğimiz filmi tekrar izlemek istedik. Sitenizde bulduk ama filmin süresi kısa geliyor, birkaç sahne eksik gibi. Tam versiyonu ekleyebilir misiniz?","s":6}
+{"k":"Altyazı","m":"Selam, bugün spor salonundan sonra kendimi ödüllendirmek için bir film açtım. İspanyolca bir filmdi ve Türkçe altyazı seçeneği var görünüyordu, seçince altyazı hiç çıkmadı. Bu filmin altyazısı yüklenmemiş galiba.","s":6}
+{"k":"Dizi bölümleri","m":"Merhaba, kızım hasta olduğu için bugün evdeydik, birlikte bir çizgi dizi izledik. Bölümlerin bazılarında ses tamamen yok. Özellikle 4 ve 5. bölümlerde. Kontrol edebilir misiniz?","s":6}
+{"k":"Film ekleme isteği","m":"Merhaba, dün akşam babamla eski filmlerden konuştuk, gençliğinde izlediği bir Kemal Sunal filmini çok özlemiş. Sitenizde aradım ama yok. Kemal Sunal filmlerini eklemeyi düşünür müsünüz?","s":6}
+{"k":"Bilgi hatası","m":"Merhaba, bu sabah kahvaltıda film sohbeti yaptık, bir filmin hangi yıl çıktığı konusunda iddiaya girdik. Sitenize baktık, 2010 yazıyor ama gerçekte 2012. Yanlış bilgi yüzünden iddiayı kaybettim, düzeltirseniz sevinirim.","s":6}
+{"k":"altyazi bozuk","m":"merhaba filmin altyazısı yarısından sonra başka filmin altyazısına dönüşüyo, alakasız cümleler çıkıyo","s":7}
+{"k":"dizi eklensin","m":"slm, sitede türk dizileri çok az. eski dizileride eklermisiniz mesela yaprak dökümü","s":7}
+{"k":"yanlış film","m":"filmin sayfası doğru ama oynatınca başka bi film başlıyo. bi kontrol edin","s":7}
+{"k":"bolum yok","m":"dizinin 4.sezonu eklenmiş ama bölümler boş tıklayınca hiçbişey açılmıyo sadece o sezon","s":7}
+{"k":"fragman","m":"filmin fragmanında başka filmin sahneleri var yanlış yüklemişsiniz","s":7}
+{"k":"puanlama","m":"filmin yaş sınırı 7+ yazıyo ama içinde küfür ve kan var, çocuklar için uygun diil","s":7}
+{"k":"Dizi bilgileri","m":"Merhaba, bir dizide fark ettiklerim:\n- Sezon 2 açıklaması sezon 1 ile aynı\n- Bölüm 5 kapak görseli eksik\n- Yaratıcı bilgisi yanlış\nDüzeltilmesini rica ederim.","s":8}
+{"k":"Film istekleri","m":"Merhaba, ekleyebileceğiniz bazı filmler:\n• Yol\n• Selvi Boylum Al Yazmalım\n• Vizontele\nKlasik Türk filmleri çok aranıyor.","s":8}
+{"k":"Altyazı hatası","m":"Merhaba,\n1) Film: Türkçe altyazılı\n2) Sorun: altyazı 40. dakikada duruyor\n3) Diğer filmler: sorunsuz\nAltyazı dosyası eksik yüklenmiş olabilir.","s":8}
+{"k":"Ses sorunu","m":"Merhaba,\n- Film: 5.1 ses yazıyor\n- Gerçekte: tek kanal, çok düşük\n- Diğer filmler: normal\nBu filmin ses dosyası kontrol edilmeli.","s":8}
+{"k":"Bölüm sırası","m":"Merhaba,\n• Bölüm 1: doğru\n• Bölüm 2 ve 3: yer değiştirmiş\n• Bölüm 4: doğru\nSıralamanın düzeltilmesini rica ederim.","s":8}
+{"k":"Film eksik","m":"Merhaba, Harry Potter serisinin son filmi yok, diger filmler var. Eklenecek mi?","s":9}
+{"k":"Altyazi","m":"selam, dizinin turkce altyazisi bazi bolumlerde yok, sadece ingilizce var","s":9}
+{"k":"Yanlis tur","m":"Merhaba, bir belgesel komedi kategorisinde gorunuyor, duzeltebilir misiniz?","s":9}
+{"k":"Poster","m":"filmin posteri cok dusuk cozunurluklu, pikselli gorunuyor","s":9}
+{"k":"Bolum sesi","m":"Merhaba, dizinin 6. bolumunde ses ile goruntu uyumsuz, digerleri normal.","s":9}
+{"k":"Fragman yanlis","m":"filmin fragmani baska bir filmin fragmani, kontrol eder misiniz","s":9}
+{"k":"Çocuk içeriklerinde yanlış sınıflandırma","m":"Merhaba, iki çocuk annesiyim ve çocuklarımın sitenizi çocuk profilinden kullanmasına izin veriyorum. Dün akşam küçük oğlum çocuk profilinde listelenen bir animasyon filmi açtı. Film animasyon ama içeriği yetişkinlere yönelik, kaba bir dil ve cinsel göndermeler var. Çocuk profilinde böyle bir filmin çıkması beni çok rahatsız etti. Filmin yaş sınıflandırmasının düzeltilmesini ve çocuk profilinden kaldırılmasını rica ediyorum.","s":10}
+{"k":"Uzun süredir beklenen dizi","m":"Merhaba, sitenize abone olmamın en büyük nedeni bir İngiliz dizisinin tüm sezonlarının burada olacağının duyurulmasıydı. Duyuruda dizinin yaz sonunda ekleneceği söylenmişti ama sonbahar bitmek üzere ve hâlâ sadece ilk sezon var. Diğer sezonların eklenme tarihi hakkında net bir bilgi alabilir miyim? Bu dizi için abone olan birçok kullanıcı olduğunu düşünüyorum.","s":10}
+{"k":"Bir filmin altyazısı ve dublajı","m":"Merhaba, işitme engelli bir kullanıcıyım ve filmleri altyazıyla izliyorum. Sitenizde izlediğim bir yerli filmde Türkçe altyazı seçeneği hiç yok. Yerli filmlerde Türkçe altyazı olmaması işitme engelliler için büyük bir sorun. Bu filme Türkçe altyazı eklemenizi, mümkünse ses efektlerini de içeren işitme engelli altyazısı koymanızı rica ediyorum.","s":10}
+{"k":"Yanlış film bilgileri","m":"Merhaba, sinema tarihine meraklı biriyim ve sitenizdeki film bilgilerini sık sık inceliyorum. Son birkaç haftada birçok filmde hata gördüm ama en çok dikkatimi çekeni şu: bir Fransız Yeni Dalga filminin sayfasında yönetmen, yıl ve oyuncular aynı adlı 2000'li yıllardan bir yeniden çevrime ait. Video ise orijinal film. Sayfa bilgilerinin orijinal filme göre düzeltilmesini rica ediyorum.","s":10}
+{"k":"Bölüm yayın takvimi","m":"Merhaba, haftalık yayınlanan bir diziyi sizin sitenizden takip ediyorum. İlk birkaç hafta bölümler yayın günü geliyordu ama son üç haftadır bölümler gecikmeli geliyor, geçen haftaki bölüm ise hiç eklenmedi. Sosyal medyada spoiler yememek için internete giremiyorum. Bölümlerin eskisi gibi zamanında eklenmesini ve eksik bölümün yüklenmesini rica ediyorum.","s":10}
+{"k":"Film","m":"Bir filmin süresi sayfada yanlış gösteriliyor.","s":1}
+{"k":"Altyazı","m":"Bir dizinin altyazıları bölüm bölüm farklı çevirmenlerden, isimler tutarsız.","s":1}
+{"k":"Ekleme","m":"Yeni Türk filmleri vizyondan ne kadar sonra sitenize geliyor?","s":1}
+{"k":"Bölüm","m":"Sezon finali eksik yüklenmiş, son 10 dakika yok.","s":1}
+{"k":"Bilgi","m":"Film sayfasındaki bütçe ve hasılat bilgileri yanlış.","s":1}
+{"k":"Bu nasıl katalog","m":"Aradığım her film ya yok ya kaldırılmış. Klasik filmlerin yarısı eksik. Biraz içerik ekleyin artık!","s":2}
+{"k":"Altyazı rezaleti","m":"Altyazının yarısı kayık yarısı yok. Üstelik sezonun tamamında aynı sorun var. Kim kontrol ediyor bunları?","s":2}
+{"k":"Film bilgisi","m":"Merhaba, bir filmin sayfasında yaş sınırı 13+ yazıyor ama fragmanın başında 18+ uyarısı çıkıyor. Hangisi doğru, çocuğuma izletmeden önce emin olmak istiyorum.","s":3}
+{"k":"İçerik Düzeltme","m":"Sayın Yetkili,\n\nBir film sayfasındaki konu özetinin filmin tüm sürprizlerini açıkladığını bildirmek isterim. Özetin spoiler içermeyecek şekilde düzenlenmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"film","m":"filmin kapağında yazan isim yanlış harf eksik","s":5}
+{"k":"dizi","m":"bu dizinin 2 sezonu daha var neden eklemediniz","s":5}
+{"k":"Altyazı","m":"Merhaba, bugün iş yerinde çok yorucu bir gündü, akşam rahatlamak için bir Japon filmi açtım. Türkçe altyazı var yazıyor ama sadece ilk 15 dakika altyazılı, sonrası yok.","s":6}
+{"k":"film ekleyin","m":"merhaba türk korku filmleri neredeyse hiç yok, dabbe serisini eklermisiniz","s":7}
+{"k":"Hatalar","m":"Merhaba,\n- Film adı: yanlış yazılmış\n- Yönetmen: eksik\n- Fragman: yanlış film\nAynı sayfada üç hata var.","s":8}
+{"k":"Film istegi","m":"Merhaba, Cem Yilmaz filmlerinin hepsi var mi? Bazilari bulunmuyor, eklenebilir mi?","s":9}
+{"k":"Bir belgeselin bilgileri","m":"Merhaba, sitenizde izlediğim bir doğa belgeselinin anlatıcısı olarak yanlış kişinin adı yazılmış. Belgeseli Türkçe dublajlı izledim ve dublaj sanatçısı ile orijinal anlatıcı karıştırılmış olabilir. Ayrıca belgeselin bölümlerinden biri iki kez eklenmiş, diğeri ise hiç yok. Bunların düzeltilmesini rica ederim.","s":10}
+{"k":"Altyazı","m":"Altyazı satırları ekranda çok kısa kalıyor, okumaya yetişemiyorum. Sadece bu filmde böyle.","s":1}
+{"k":"Film","m":"Film sayfasında 'yakında' yazıyor ama film bir yıldır yayında.","s":1}
+{"k":"Oyuncu","m":"Oyuncu sayfasına tıklayınca başka bir oyuncunun sayfası açılıyor.","s":1}
+{"k":"Ekleme isteği","m":"Pixar filmlerinden hangileri sitede var? Toy Story 4 yok sanırım, ekler misiniz?","s":1}
+{"k":"Bölüm","m":"Dizinin özel bölümü (Noel bölümü) listede yok.","s":1}

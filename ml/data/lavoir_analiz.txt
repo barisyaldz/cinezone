@@ -1,0 +1,163 @@
+=== BİRİMLER (etiketler) ===
+
+[banka_destek] bir bankanın internet şubesindeki canlı destek hattı
+   kart_hizmetleri        kart hizmetleri: kartlı ödemeler, kart limitleri, kart bloke etme, bekleyen ya da itiraz edilen kart harcamaları
+   dolandırıcılık         dolandırıcılık ekibi: müşterinin izni olmadan çekilen paralar, dolandırıcılık, çalınan kimlik bilgileri
+   krediler               kredi ve konut kredisi: taksitler, faiz oranları ve mevcut kredide değişiklikler
+   hesap_hizmetleri       hesap hizmetleri: hesap açma ve kapatma, hesap ekstreleri, havale ve EFT
+   şikâyet_birimi         resmî şikâyetler: müşterinin tazminat istediği banka ücreti itirazları
+
+[belediye_başvuru] bir büyükşehir belediyesinin Alo 153 çözüm merkezi
+   su_kanalizasyon        su ve kanalizasyon: su kesintisi, patlak boru ve kanalizasyon taşması
+   fen_işleri             fen işleri: yol, kaldırım ve çukur onarımı, geciken yol çalışmaları
+   temizlik_işleri        temizlik işleri: çöp toplama ve sokak temizliği
+   zabıta                 zabıta: kural ihlalleri, işyeri denetimi, gürültü, kaldırım işgali ve kaçak döküm
+   sosyal_yardım          sosyal yardım: ihtiyaç sahibi ailelerin geçim desteği başvuruları
+
+[bt_destek] orta ölçekli bir şirketin çalışanların kullandığı iç bilgi teknolojileri destek masası
+   servis_masası          servis masası: şifre sıfırlama, kilitlenen hesaplar, erişim talepleri
+   cihaz_destek           cihaz ekibi: dizüstü, masaüstü bilgisayarlar, telefonlar ve bunların donanımı ya da yerel yazılımları
+   ağ_ekibi               ağ ekibi: VPN, Wi-Fi ve bağlantı sorunları
+   güvenlik               güvenlik operasyonları: oltalama, zararlı yazılım ve şüpheli etkinlikler
+   uygulamalar            iş uygulamaları ekibi: şirketin web uygulamalarındaki kesintiler ve hatalar
+
+[e_devlet_destek] e-Devlet Kapısı'nın vatandaşlara yönelik canlı destek hattı
+   giriş_destek           giriş desteği: e-Devlet şifresi alma, şifre yenileme ve giriş sorunları
+   teknik_destek          teknik destek: mobil uygulamada ya da internet sitesinde çıkan hatalar
+   belge_birimi           belge birimi: barkodlu belge oluşturma ve belge doğrulama
+   kurum_yönlendirme      kurum yönlendirme: bilgiyi sağlayan kurumun kendi kayıtlarındaki eksik ya da hatalı bilgiler ve yabancı uyruklu kişilerin şifre ve giriş işlemleri (PTT, Göç İdaresi)
+   güvenlik_birimi        güvenlik birimi: hesaba izinsiz giriş şüphesi ve kişinin yapmadığı işlemler
+
+[e_ticaret_iade] pazaryeri de olan bir online alışveriş sitesinin müşteri hizmetleri sohbeti
+   iade_masası            iade masası: standart iade ve değişimler
+   para_iadesi            para iadesi ekibi: kusurlu ya da yanlış gönderilen ürünlerde para iadesi
+   lojistik               lojistik: hasarlı ya da yanlış gönderilen ürünlerin yenisinin gönderilmesi
+   pazaryeri_destek       pazaryeri desteği: pazaryerindeki satıcıların siparişleri
+   garanti_servisi        garanti servisi: iade süresi geçtikten sonra bozulan ürünler
+
+[enerji_dağıtım] bir şehirdeki elektrik ve doğalgaz şirketlerinin ortak müşteri hizmetleri hattı
+   arıza_ekibi            arıza ekibi: elektrik ya da doğalgaz kesintileri ve şebeke arızaları
+   sayaç_birimi           sayaç birimi: sayaç okuma, tahmini faturalar, sayaç değişimi ve bozuk sayaçlar
+   fatura_tedarik         fatura ve tedarik: fatura, tarife ve ödeme soruları
+   abonelik               abonelik işlemleri: yeni abonelik, abonelik iptali ve devri
+   gaz_acil               doğalgaz acil: gaz kaçağı ve gaz kokusu bildirimleri
+
+[ik_talepleri] büyük bir şirketin çalışanların kullandığı iç insan kaynakları destek masası
+   bordro                 bordro: maaşlar, maaş bordroları ve kesintiler
+   yan_haklar             yan haklar: özel sağlık sigortası ve bireysel emeklilik planları
+   izin_birimi            izin birimi: yıllık izin, hastalık izni ve doğum izni
+   çalışan_ilişkileri     çalışan ilişkileri: iş yerindeki anlaşmazlıklar ve şikâyetler
+   taşeron_masası         dış kaynak masası: dışarıdan çalışanların faturaları ve sözleşme koşulları
+   uluslararası_ik        uluslararası İK: yurt dışında çalışan personelin maaş ve yan hakları
+
+[kargo_teslimat] bir kargo şirketinin müşteri hizmetleri
+   takip_destek           takip desteği: geciken kargolar ve teslimat durumu
+   hasar_tazmin           hasar ve tazmin: kaybolan ya da hasar gören değerli kargolar
+   gümrük_masası          gümrük masası: gümrükte bekleyen yurt dışı gönderileri
+   yeniden_teslimat       yeniden teslimat: alıcılar için yeni teslimat zamanı
+   gönderici_destek       gönderici desteği: kargo gönderen kişi ve işletmelere yardım
+
+[klinik_yönlendirme] genel bir tıp kliniğinin hasta mesaj portalı (yalnız yönlendirme, teşhis yok)
+   randevu_masası         randevu masası: randevu alma ve randevu değiştirme
+   reçete_yenileme        mevcut hastalar için reçete yenileme
+   tahlil_sonuçları       tahlil sonuçları: test sonuçlarıyla ilgili sorular
+   faturalama             faturalama birimi: sigorta faturası soruları
+   mali_danışmanlık       mali danışmanlık: ücreti kendisi ödeyen hastaların faturaları
+   hemşire_hattı          hemşire hattı: yeni belirtileri olan hastalar
+
+[kvkk_talepleri] müşteri hesaplarını ve verilerini saklayan bir online hizmetin müşteri destek kanalı
+   kvkk_birimi            kişisel verilerin korunması birimi: kişisel verilere erişim, silme ya da düzeltme talepleri
+   güvenlik_olay          güvenlik olay müdahalesi: izinsiz erişilen veriler, sızıntılar, ele geçirilen hesaplar
+   hukuk                  hukuk birimi: tazminat talepleri ve imzalı sözleşmeden doğan anlaşmazlıklar
+   faturalama             faturalama: ücretler, iadeler ve kayıtlı ödeme bilgileri
+   müşteri_destek         müşteri desteği: hesap ayarları ve teknik sorunlar
+
+[operatör_destek] bir mobil ve ev interneti operatörünün müşteri destek sohbeti
+   teknik_destek          teknik destek: mobil şebeke arızaları ve uzaktan sorun giderme
+   fatura                 fatura: ücretler, faturalar ve ödeme soruları
+   satış                  satış: ilk aylardaki tarife değişiklikleri, yükseltmeler ve iptaller
+   müşteri_tutma          müşteri tutma ekibi: ayrılmak isteyen uzun süreli müşteriler
+   yurt_dışı_masası       yurt dışı masası: yurt dışındayken hizmet ve ücretler
+   saha_teknisyeni        saha teknisyenleri: ziyaret gerektiren ev interneti ve TV arızaları
+
+[seyahat_değişiklik] bir online seyahat acentesinin müşteri hizmetleri
+   uçuş_değişiklik        uçuş değişiklikleri: uçuş ve paket turlarda yeni tarihler ve ek hizmetler
+   otel_masası            otel masası: otel rezervasyonu değişiklikleri
+   iade_masası            iade masası: iptaller ve para iadesi
+   özel_yardım            özel yardım: sağlık ve hareket kısıtlılığı desteği
+   grup_rezervasyon       grup rezervasyonları: on veya daha fazla yolculu rezervasyonlar
+
+[sgk_işlemleri] Sosyal Güvenlik Kurumu'nun Alo 170 çağrı merkezi
+   emeklilik              emeklilik birimi: emeklilik başvurusu, emeklilik hesaplama ve aylık bağlama
+   genel_sağlık           genel sağlık sigortası: hastanede ya da eczanede sağlık hizmeti alamama ve provizyon sorunları
+   prim_borç              prim ve borç birimi: prim borcu yüzünden durdurulan emeklilik ya da sağlık hizmetleri, borç yapılandırma ve ödeme
+   rapor_ödeme            rapor ödemeleri: iş göremezlik ödeneği (rapor parası) ve iş kazası ödemeleri
+   işveren_hizmetleri     işveren hizmetleri: işe giriş ve işten çıkış bildirgeleri, aylık prim ve hizmet belgeleri
+
+[sigorta_hasar] bir sigorta şirketinin hasar ihbar hattı
+   kasko_hasar            kasko hasar: sigortalı araçlardaki hasarlar
+   konut_hasar            konut hasar: sigortalı evlerdeki hasarlar
+   seyahat_hasar          seyahat hasar: kayıp ya da hasarlı bagaj ve seyahat sorunları
+   büyük_hasar            büyük hasar birimi: araç ya da konutlardaki yüksek tutarlı hasarlar
+   özel_inceleme          özel inceleme: polis tutanağı olmadan bildirilen hırsızlıklar
+
+[yazılım_destek] kurumsal bir yazılım (SaaS) şirketinin destek portalı
+   teknik_destek          teknik destek: hatalar, kesintiler ve performans
+   faturalama             faturalama: faturalar ve ödemeler
+   hesap_yönetimi         hesap yönetimi: bireysel erişim, lisanslar ve roller
+   güvenlik_ekibi         güvenlik ekibi: şüpheli girişler ve olası ihlaller
+   api_destek             API desteği: kurumsal müşteriler için entegrasyon yardımı
+
+[öğrenci_işleri] bir üniversitenin öğrenci işleri ofisi
+   öğrenci_işleri         öğrenci işleri: ders kaydı, sınavlar ve transkript
+   burs_ve_harç           burs ve harç birimi: harç ödemeleri ve burslar
+   yurt_ofisi             yurt ofisi: öğrenci barınması
+   uluslararası_ofis      uluslararası ofis: yabancı öğrenciler için vize ve harç işlemleri
+   engelli_birimi         engelli öğrenci birimi: belgelenmiş durumlar için sınav ve ders düzenlemeleri
+   akademik_danışmanlık   akademik danışmanlık: geç kayıt dilekçeleri
+
+=== KAYIT SAYILARI / ALANLAR ===
+test_seen      banka_destek              610  gold: {'hesap_hizmetleri': 95, 'dolandırıcılık': 126, 'krediler': 96, 'şikâyet_birimi': 60, 'kart_hizmetleri': 233}
+test_seen      belediye_başvuru          569  gold: {'zabıta': 199, 'su_kanalizasyon': 121, 'sosyal_yardım': 81, 'temizlik_işleri': 66, 'fen_işleri': 102}
+test_seen      bt_destek                 673  gold: {'uygulamalar': 173, 'cihaz_destek': 166, 'servis_masası': 109, 'güvenlik': 146, 'ağ_ekibi': 79}
+test_seen      e_devlet_destek           679  gold: {'giriş_destek': 195, 'belge_birimi': 114, 'kurum_yönlendirme': 177, 'güvenlik_birimi': 86, 'teknik_destek': 107}
+test_seen      e_ticaret_iade            659  gold: {'lojistik': 105, 'iade_masası': 198, 'pazaryeri_destek': 189, 'para_iadesi': 143, 'garanti_servisi': 24}
+test_seen      ik_talepleri              666  gold: {'bordro': 134, 'uluslararası_ik': 51, 'izin_birimi': 123, 'yan_haklar': 80, 'çalışan_ilişkileri': 159, 'taşeron_masası': 119}
+test_seen      kvkk_talepleri            651  gold: {'kvkk_birimi': 292, 'güvenlik_olay': 172, 'hukuk': 49, 'faturalama': 35, 'müşteri_destek': 103}
+test_seen      operatör_destek           649  gold: {'teknik_destek': 100, 'saha_teknisyeni': 98, 'satış': 147, 'yurt_dışı_masası': 79, 'fatura': 156, 'müşteri_tutma': 69}
+test_seen      seyahat_değişiklik        669  gold: {'uçuş_değişiklik': 230, 'otel_masası': 90, 'özel_yardım': 42, 'grup_rezervasyon': 122, 'iade_masası': 185}
+test_seen      sgk_işlemleri             674  gold: {'emeklilik': 189, 'genel_sağlık': 101, 'rapor_ödeme': 157, 'işveren_hizmetleri': 133, 'prim_borç': 94}
+test_seen      sigorta_hasar             641  gold: {'büyük_hasar': 168, 'konut_hasar': 139, 'seyahat_hasar': 116, 'kasko_hasar': 168, 'özel_inceleme': 50}
+test_zeroshot  enerji_dağıtım           1268  gold: {'abonelik': 169, 'sayaç_birimi': 328, 'fatura_tedarik': 204, 'arıza_ekibi': 489, 'gaz_acil': 78}
+test_zeroshot  kargo_teslimat           1337  gold: {'yeniden_teslimat': 205, 'gümrük_masası': 156, 'takip_destek': 475, 'hasar_tazmin': 158, 'gönderici_destek': 343}
+test_zeroshot  klinik_yönlendirme       1255  gold: {'faturalama': 175, 'randevu_masası': 291, 'tahlil_sonuçları': 244, 'reçete_yenileme': 182, 'hemşire_hattı': 284, 'mali_danışmanlık': 79}
+test_zeroshot  yazılım_destek           1344  gold: {'teknik_destek': 644, 'güvenlik_ekibi': 147, 'hesap_yönetimi': 194, 'faturalama': 283, 'api_destek': 76}
+test_zeroshot  öğrenci_işleri           1335  gold: {'engelli_birimi': 142, 'öğrenci_işleri': 424, 'burs_ve_harç': 255, 'uluslararası_ofis': 196, 'yurt_ofisi': 215, 'akademik_danışmanlık': 103}
+train          banka_destek             3701  gold: {'krediler': 625, 'dolandırıcılık': 727, 'kart_hizmetleri': 1339, 'şikâyet_birimi': 265, 'hesap_hizmetleri': 745}
+train          belediye_başvuru         3781  gold: {'zabıta': 1160, 'sosyal_yardım': 618, 'su_kanalizasyon': 991, 'fen_işleri': 531, 'temizlik_işleri': 481}
+train          bt_destek                3990  gold: {'güvenlik': 826, 'servis_masası': 688, 'cihaz_destek': 1062, 'uygulamalar': 836, 'ağ_ekibi': 578}
+train          e_devlet_destek          4108  gold: {'kurum_yönlendirme': 940, 'güvenlik_birimi': 631, 'belge_birimi': 852, 'teknik_destek': 811, 'giriş_destek': 874}
+train          e_ticaret_iade           4052  gold: {'iade_masası': 1410, 'para_iadesi': 711, 'garanti_servisi': 214, 'pazaryeri_destek': 1156, 'lojistik': 561}
+train          ik_talepleri             4128  gold: {'çalışan_ilişkileri': 789, 'bordro': 863, 'uluslararası_ik': 377, 'izin_birimi': 966, 'yan_haklar': 496, 'taşeron_masası': 637}
+train          kvkk_talepleri           3907  gold: {'müşteri_destek': 660, 'güvenlik_olay': 915, 'faturalama': 232, 'hukuk': 340, 'kvkk_birimi': 1760}
+train          operatör_destek          3909  gold: {'müşteri_tutma': 502, 'teknik_destek': 512, 'saha_teknisyeni': 672, 'fatura': 798, 'satış': 1035, 'yurt_dışı_masası': 390}
+train          seyahat_değişiklik       4081  gold: {'grup_rezervasyon': 591, 'uçuş_değişiklik': 1518, 'iade_masası': 1199, 'özel_yardım': 208, 'otel_masası': 565}
+train          sgk_işlemleri            4152  gold: {'işveren_hizmetleri': 818, 'emeklilik': 1109, 'rapor_ödeme': 988, 'genel_sağlık': 780, 'prim_borç': 457}
+train          sigorta_hasar            3975  gold: {'seyahat_hasar': 879, 'kasko_hasar': 1128, 'özel_inceleme': 377, 'konut_hasar': 876, 'büyük_hasar': 715}
+TOPLAM: 57463 | kind: {'a': 31230, 'b': 20100, 'c': 6133}
+Eksik alanlar: yok
+Aynı ilk mesajı paylaşan kayıt: 57442 | benzersiz ilk mesaj: 10379
+Tamamen aynı yazışma (state) tekrarı: 22096
+Türkçe karaktersiz ilk mesaj: 645 (%1.1) | İngilizce görünen: 0
+Yazım stilleri:
+     6571  kısa ve öz, bir iki cümle
+     6393  sinirli ve biraz kızgın
+     6235  kibar ama kafası karışık, hangi bilginin önemli olduğundan emin değil
+     6116  resmî, selamlama ve kapanışı olan bir iş e-postası gibi
+     5955  gündelik sohbet mesajı, küçük harflerle, noktalamaya dikkat etmeden
+     5802  gününe dair alakasız bir ayrıntı da içeren
+     5591  birkaç yazım hatasıyla ve gündelik bir dille
+     5349  ne olduğunu madde işaretleriyle sıralayan
+     5140  Türkçe karakter kullanmadan yazılmış (ı yerine i, ş yerine s, ğ yerine g gibi)
+     4311  ayrıntılı, biraz arka plan hikâyesiyle
+İlk mesaj uzunluğu (kelime): min 2, ort 56, maks 176

@@ -1,0 +1,40 @@
+{"k":"Altyazı her filmde","m":"Altyazıyı açıyorum, hangi film olursa olsun yazı çıkmıyor.","s":1}
+{"k":"Tüm filmlerde altyazı","m":"Bütün içeriklerde altyazı seçeneği gri, tıklanmıyor.","s":1}
+{"k":"altyazi yok","m":"hicbir filmde altyazi gorunmuyor","s":9}
+{"k":"Ses yok","m":"Dünden beri hiçbir videoda ses gelmiyor, bilgisayarın sesi açık.","s":1}
+{"k":"Oynatmıyor","m":"Hangi filme tıklarsam tıklayayım sonsuz yükleme dönüyor.","s":1}
+{"k":"hata kodu","m":"film acarken hata 4002 cikiyor","s":9}
+{"k":"Hata 500","m":"Her film sayfasında 500 sunucu hatası alıyorum.","s":1}
+{"k":"Mesaj hatası","m":"Mesajı yazıp gönderiyorum, kırmızı ünlem çıkıyor ve gitmiyor. Herhangi bir yaptırım uyarısı almadım.","s":1}
+{"k":"Mesaj iletilmiyor","m":"Mesajlar 'iletilemedi' diye kalıyor, sohbeti yenileyince de yok. Hesabımda kısıtlama görünmüyor.","s":3}
+{"k":"Sohbet açılmıyor","m":"Sohbet ekranı beyaz kalıyor, herhangi bir uyarı da yok.","s":1}
+{"k":"mesaj atamiyorum","m":"mesaj atamiyorum gonder tusu calismiyor ceza yemedim","s":9}
+{"k":"Yorum butonu","m":"Yorum kutusuna yazıyorum, Gönder'e basınca hiçbir şey olmuyor.","s":1}
+{"k":"Yorumlar yüklenmiyor","m":"Film sayfalarında yorumlar kısmı sürekli dönüyor, hiç açılmıyor.","s":1}
+{"k":"Puan kaydedilmiyor","m":"Puan veriyorum, sayfa yenilenince sıfırlanıyor. Hata mesajı yok.","s":1}
+{"k":"Bildirim yok","m":"Bildirim zili hiç güncellenmiyor, haftalardır yeni uyarı düşmedi.","s":1}
+{"k":"Bülten maili","m":"Yeni film duyuru mailleri bir süredir gelmiyor, ayarlarım açık.","s":1}
+{"k":"Bildirim e-postası","m":"Eskiden yorumuma cevap gelince e-posta alıyordum, artık almıyorum.","s":1}
+{"k":"Tema bozuk","m":"Koyu tema açıkken menüdeki yazılar görünmüyor, okunmuyor.","s":1}
+{"k":"Koyu tema","m":"Koyu temayı seçince butonlar kayboluyor, düzeltin.","s":2}
+{"k":"Mobil görünüm","m":"Telefonda menü ekranın dışına taşıyor, tıklayamıyorum.","s":1}
+{"k":"Televizyon","m":"Akıllı TV uygulaması logoda takılıp kalıyor.","s":1}
+{"k":"Tablet","m":"Tablette uygulama güncellemeden sonra açılınca siyah ekran veriyor.","s":1}
+{"k":"yavaş","m":"site cok agir sayfalar gec aciliyor","s":9}
+{"k":"Aşırı yavaş","m":"Akşam saatlerinde site 20-30 saniyede açılıyor, internetim sorunsuz.","s":1}
+{"k":"Geçmiş boş","m":"İzlediklerim geçmişte görünmüyor, liste tamamen boş duruyor.","s":1}
+{"k":"Kaldığım yer","m":"Filmi durdurup sonra açınca kaldığım yerden devam etmiyor, her filmde başa dönüyor.","s":1}
+{"k":"İzleme listesi","m":"İzleme listem açılmıyor, boş sayfa geliyor.","s":1}
+{"k":"Diğer profiller","m":"Başka üyelerin profillerine girince sayfa hata veriyor.","s":1}
+{"k":"Kullanıcı sayfası","m":"Arkadaşımın profiline tıklıyorum, boş ekran geliyor. Herkeste böyle.","s":3}
+{"k":"Filtreler","m":"Tür filtresini seçince sonuçlar değişmiyor, filtre çalışmıyor.","s":1}
+{"k":"arama bozuk","m":"arama yapinca hic sonuc gelmiyor","s":9}
+{"k":"Görevler","m":"Görev sayfası yüklenmiyor, sonsuza kadar dönüyor.","s":1}
+{"k":"Görev ilerlemesi","m":"Film izliyorum ama görev ilerlemem hiç artmıyor, sayaç takılı kalmış.","s":3}
+{"k":"Tam ekran","m":"Tam ekrana geçince video donuyor, hangi tarayıcıyı kullanırsam kullanayım.","s":1}
+{"k":"Kalite ayarı","m":"Oynatıcıdaki kalite menüsü açılmıyor, hiçbir videoda seçemiyorum.","s":1}
+{"k":"Sayfa düzeni","m":"Ana sayfada kartlar üst üste biniyor, tarayıcı önbelleğini de sildim.","s":1}
+{"k":"Merhaba","m":"Merhaba,\n- Tarayıcı: Edge\n- Sorun: videolar başlamıyor\n- Hata: ağ hatası\n- Başka cihaz: aynı\nYardımcı olur musunuz?","s":8}
+{"k":"Yeğenimle film gecesi","m":"Yeğenimle film gecesi yapacaktık, patlamışımızı hazırladık, ama site açılmadı. Üç farklı filmi denedik, hepsinde bağlantı hatası verdi.","s":6}
+{"k":"Site kapalı mı","m":"Site bütün gün açılmıyor, bakımda mı?","s":1}
+{"k":"Buton","m":"Beğen butonuna basınca sayfa başa atıyor, çok rahatsız edici.","s":2}

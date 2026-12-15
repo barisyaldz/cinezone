@@ -1,0 +1,40 @@
+{"k":"Giriş olmuyor","m":"Şifrem doğru ama 'erişiminiz geçici olarak durduruldu' uyarısıyla geri atılıyorum.","s":1}
+{"k":"Hesap açılmıyor","m":"Girince hesabın askıda olduğu ve kalan gün sayısı çıkıyor. Neden askıya alındım?","s":3}
+{"k":"giris yapamiyorum","m":"giris yapinca hesabiniz kapatildi kural ihlali diyor bana hic bilgi verilmedi","s":9}
+{"k":"Kısıtlı hesap","m":"Hesabımda 'kısıtlı' ibaresi görüyorum, bunun ne kadar süreceğini öğrenebilir miyim?","s":1}
+{"k":"Rozet","m":"Kullanıcı adımın yanına 'cezalı' işareti gelmiş, kaldırılması için ne yapmalıyım?","s":3}
+{"k":"Hesap durumu sorusu","m":"Ayarlar sayfasında hesap durumum 'sınırlı' görünüyor, sebebini söyler misiniz?","s":1}
+{"k":"yorum yazamıyorum","m":"yorum alanı kapalı 7 gün sonra açılacak diyor ne yaptım anlamadım","s":5}
+{"k":"Yorumlarım","m":"Yorum atmak istediğimde 'yorum hakkınız kaldırıldı' uyarısı alıyorum. Neye dayanarak?","s":1}
+{"k":"yorumcu","m":"yorum yapma iznim elimden alinmis 30 gun yaziyor haksizlik","s":9}
+{"k":"Oy veremiyorum","m":"Film puanlayınca 'hesabınız puanlama için engellendi' diyor, itiraz etmek istiyorum.","s":1}
+{"k":"Puan yetkim","m":"Şüpheli hareket denilerek puan verme hakkım alınmış, ben sadece çok film izledim.","s":3}
+{"k":"Mesaj yazamıyorum","m":"Özel mesaj göndermek isteyince 'mesajlaşma yetkiniz askıda' çıkıyor. Kimseye bir şey yapmadım.","s":1}
+{"k":"Sohbet","m":"Sohbette susturuldum, kaç gün sürüyor ve itirazı nereye yapacağım?","s":1}
+{"k":"sessize alma","m":"sohbette sessize alinmisim sebebi ne","s":9}
+{"k":"IP engeli","m":"Eve yeni internet bağlattık, bu IP adresi yasaklı diyor. Daha önce kimse kullanmadıysa bile mi?","s":3}
+{"k":"Erişim engeli","m":"Siteye girince 'bu adresten erişim engellendi' yazıyor, telefondan mobil veriyle açılıyor.","s":1}
+{"k":"403","m":"403 hatası ve 'yasaklı IP' yazısı görüyorum, itiraz etmek istiyorum.","s":1}
+{"k":"Üniversite yurdu","m":"Yurdun internetinden bağlanamıyoruz, IP banı var deniyor. Başkası yapmış olmalı, kaldırır mısınız?","s":6}
+{"k":"Benim yazmadım","m":"Hesabımdan yeğenim hakaret etmiş, cezayı ben yedim. Yasağı kaldırın, tekrarlanmayacak.","s":3}
+{"k":"Çalınan hesap cezası","m":"Hesabımı ele geçirenler spam atmış ve ban yemişim. Hesabı geri aldım, banı kaldırmanızı istiyorum.","s":3}
+{"k":"Arkadaşım yazdı","m":"arkadasim benim hesaptan kufur etmis ben degildim yasagi acin","s":9}
+{"k":"Süresi bitti","m":"Cezam bitti görünüyor ama yorum kutusu hâlâ kapalı, yasak kalkmadı.","s":1}
+{"k":"Ban bitmedi","m":"Dün bitmesi gereken uzaklaştırma hâlâ devam ediyor, kim kaldıracak?","s":2}
+{"k":"Misafir formu","m":"Hesabım kapatıldığı için giriş yapamıyorum, bu yüzden buradan yazıyorum. Kalıcı kapatma kararını yeniden değerlendirin.","s":4}
+{"k":"İtiraz","m":"Sayın yetkili, hesabıma uygulanan süresiz yaptırıma itiraz ediyorum. Ayrıntılı gerekçe paylaşılmasını rica ederim.","s":4}
+{"k":"Son uyarı","m":"Hesabıma resmî uyarı gelmiş, hiçbir kuralı çiğnemedim. Bu uyarıyı silin.","s":2}
+{"k":"Uyarı puanım","m":"Profilimde iki uyarı görünüyor, üçüncüde kapanacakmış. Haksız olanını nasıl kaldırtırım?","s":3}
+{"k":"BAN","m":"BANLANDIM VE SEBEP BİLE YAZMIYOR, BU KADAR MI, HEMEN AÇIN!","s":2}
+{"k":"banlandim","m":"banlandim ama spoiler vermedim yanlis biri sikayet etmis olabilir","s":9}
+{"k":"Haksız ceza","m":"Spoiler verdiğim iddiasıyla ceza aldım ama yazdığım yorumda hiçbir spoiler yoktu.","s":1}
+{"k":"Af","m":"Yaptığımın yanlış olduğunu biliyorum, kendimi düzelttim. Kalıcı banımı açma şansım var mı?","s":3}
+{"k":"Ne zaman biter","m":"Yasağımın bitiş tarihini hiçbir yerde göremiyorum, nereden bakarım?","s":1}
+{"k":"Paylaşım yasağı","m":"Liste paylaşamıyorum, 'bu işlem hesabınıza kapatıldı' diyor. Neden?","s":1}
+{"k":"Tartışma","m":"Bir kullanıcıyla tartıştık, ikimiz de küfrettik ama sadece beni susturdunuz. Cezam kalksın.","s":2}
+{"k":"Hesap kapatma kararı","m":"Merhaba,\n- Tarih: dün\n- Sebep: belirtilmedi\n- Durum: hesap kapalı\nKararın gözden geçirilmesini istiyorum.","s":8}
+{"k":"Tatil dönüşü","m":"Tatilden döndüm, plaj fotoğraflarımı paylaşacaktım, girince hesabımın dondurulduğunu gördüm. Ortada hiçbir şey yokken neden ceza verildi?","s":6}
+{"k":"Yıllık üye","m":"Beş yıldır üyeyim, hiç sorun çıkarmadım. Geçen hafta bir filme eleştiri yazdım ve ertesi gün hesabım kısıtlandı. Eleştirimde küfür yoktu. Bu kısıtlamanın yeniden değerlendirilmesini istiyorum.","s":10}
+{"k":"Otomatik ceza","m":"Sistem otomatik olarak beni spam diye işaretleyip mesajlarımı kapatmış, ben insanım.","s":2}
+{"k":"cezali","m":"cezaliyim ama neden bilmiyorum kim karar verdi","s":5}
+{"k":"Kalıcı","m":"Hesabım kalıcı kapatıldı, verilerimi kaybetmeden itiraz edebilir miyim?","s":1}

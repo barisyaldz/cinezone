@@ -1,0 +1,87 @@
+{"k":"Video oynatılmıyor","m":"Hiçbir film açılmıyor, oynat tuşuna basınca siyah ekranda kalıyor.","s":1}
+{"k":"Site çok yavaş","m":"Son iki gündür site çok yavaş açılıyor, sayfalar 20-30 saniyede yükleniyor.","s":1}
+{"k":"Uygulama çöküyor","m":"Android uygulaması açılır açılmaz kapanıyor.","s":1}
+{"k":"Arama çalışmıyor","m":"Arama kutusuna ne yazarsam yazayım sonuç çıkmıyor.","s":1}
+{"k":"Bildirimler gelmiyor","m":"Takip ettiğim dizinin yeni bölüm bildirimleri gelmiyor. Bildirim ayarlarım açık.","s":1}
+{"k":"Donma","m":"Filmler birkaç dakikada bir donuyor ve yükleniyor simgesi çıkıyor. İnternetim hızlı.","s":1}
+{"k":"Hata kodu","m":"Video açarken 'Hata 500: sunucu hatası' yazıyor.","s":1}
+{"k":"Tam ekran","m":"Tam ekran butonu çalışmıyor, video küçük pencerede kalıyor.","s":1}
+{"k":"İzleme listesi yüklenmiyor","m":"İzleme listem sayfası sürekli yükleniyor ama hiç açılmıyor.","s":1}
+{"k":"Ses gelmiyor","m":"Hiçbir videoda ses gelmiyor, bilgisayarımın sesi açık, YouTube'da ses var.","s":1}
+{"k":"Kaldığım yerden devam","m":"Kaldığım yerden devam et özelliği çalışmıyor, her film baştan başlıyor.","s":1}
+{"k":"Sayfa açılmıyor","m":"Film detay sayfalarına tıklayınca 'sayfa bulunamadı' hatası alıyorum.","s":1}
+{"k":"Altyazı butonu","m":"Altyazı butonu hiçbir filmde çalışmıyor, tıklayınca menü açılmıyor.","s":1}
+{"k":"Televizyonda açılmıyor","m":"Akıllı TV uygulaması güncellemeden sonra açılmıyor, logo ekranında kalıyor.","s":1}
+{"k":"SİTE YİNE ÇÖKTÜ","m":"Bu hafta üçüncü kez site tamamen çöktü! Akşam tam film izleyecekken 'servis kullanılamıyor' yazıyor. Para ödüyoruz, sunucularınızı düzeltin.","s":2}
+{"k":"Sürekli donuyor","m":"Film izlemek işkenceye döndü. Her beş dakikada donuyor, kalite kendi kendine 240p'ye düşüyor. 100 Mbps internetim var, sorun sizde!","s":2}
+{"k":"Uygulama berbat","m":"Son güncellemeden beri uygulama tamamen kullanılamaz halde. Menüler açılmıyor, videolar başlamıyor. Eski sürüme dönün ya da düzeltin.","s":2}
+{"k":"Yorum yazamıyorum","m":"Yorum gönder butonuna basıyorum, hiçbir şey olmuyor! Yarım saattir uzun bir yorum yazdım ve hepsi gitti. Bu buton ne zaman düzelecek?","s":2}
+{"k":"İzleme geçmişim silindi","m":"Bütün izleme geçmişim bir gecede yok olmuş! Ben bir şey silmedim. Sisteminizde ne oluyor, geri getirin.","s":2}
+{"k":"Bildirim spamı","m":"Aynı bildirim günde 20 kere geliyor! Telefonum sürekli titriyor. Bu hatayı düzeltin, yoksa uygulamayı silmek zorunda kalacağım.","s":2}
+{"k":"Video sorunu","m":"Merhaba, film izlerken görüntü bir süre sonra donuyor ama ses devam ediyor. Önce internetimden şüphelendim ama başka sitelerde sorun yok. Tarayıcıdan mı kaynaklanıyor, bilgisayardan mı bilemedim. Ne denememi önerirsiniz?","s":3}
+{"k":"Uygulama","m":"Merhaba, telefondaki uygulamada bazen ana sayfa boş geliyor, bazen de filmler görünüyor. Belki internet bağlantımla ilgilidir, belki de telefonumun eski olmasıyla. Hangi bilgileri göndermem işinize yarar?","s":3}
+{"k":"Bir şeyler ters gidiyor","m":"Merhaba, siteye girince bazı resimler yüklenmiyor, butonlar yerinden kaymış gibi duruyor. Tarayıcımı güncellemem mi gerekiyor, yoksa sizin tarafta bir sorun mu var, emin olamadım. Ekran görüntüsü gönderebilirim.","s":3}
+{"k":"Oynatma","m":"Merhaba, filmi başlattığımda 'bu içerik cihazınızda oynatılamıyor' yazıyor. Daha önce aynı bilgisayardan izliyordum. Bir ayar mı değişti, bir eklenti mi engelliyor bilmiyorum.","s":3}
+{"k":"İndirme","m":"Merhaba, uygulamadan film indirmeye çalışıyorum ama indirme yüzde 99'da takılıyor. Telefonda yer var sanırım, ama belki yeterli değildir. Ne kadar yer gerekiyor, başka ne kontrol etmeliyim?","s":3}
+{"k":"Puan veremiyorum","m":"Merhaba, filmlere yıldız vermeye çalışıyorum ama tıkladığımda yıldızlar kaydedilmiyor, sayfayı yenileyince boş görünüyor. Belki giriş yapmamışımdır diye düşündüm ama giriş yapmış görünüyorum.","s":3}
+{"k":"Teknik Arıza Bildirimi","m":"Sayın Teknik Destek,\n\nİki gündür platformunuz üzerinden hiçbir içeriği oynatamamaktayım. Oynatıcı yüklenmekte ancak video başlamamaktadır. Chrome ve Edge tarayıcılarında aynı sorun devam etmektedir.\n\nBilgilerinize sunar, çözüm rica ederim.","s":4}
+{"k":"Mobil Uygulama Hatası","m":"Merhaba,\n\niOS uygulamanızın son sürümünde giriş yaptıktan sonra uygulama beyaz ekranda kalmaktadır. Uygulamayı silip yeniden yüklememe rağmen sorun devam etmektedir.\n\nİyi çalışmalar.","s":4}
+{"k":"Performans Sorunu","m":"Sayın Yetkili,\n\nSitenizin özellikle akşam saatlerinde ciddi şekilde yavaşladığını ve video yüklenme sürelerinin uzadığını bildirmek isterim. Konunun incelenmesini rica ederim.\n\nSaygılarımla,\nCan","s":4}
+{"k":"Bildirim Sistemi Arızası","m":"Merhaba,\n\nHesabıma gelen bildirimler okundu olarak işaretlenemiyor ve bildirim sayacı sürekli aynı sayıyı göstermektedir. Sorunun giderilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Erişim Problemi","m":"Sayın Teknik Ekip,\n\nSitenize Safari tarayıcısı üzerinden erişim sağlandığında sayfalar düzgün görüntülenmemekte, menüler çalışmamaktadır. Diğer tarayıcılarda sorun yaşanmamaktadır.\n\nSaygılarımla.","s":4}
+{"k":"video","m":"video açılmıyo sürekli dönüyo yükleniyo diyo","s":5}
+{"k":"site","m":"site açılmıyo bugün sizde mi sorun var","s":5}
+{"k":"uygulama","m":"uygulamaya giriyorum direk kapanıyo samsung telefon","s":5}
+{"k":"arama","m":"arama yapınca alakasız filmler çıkıyo yazdığım film çıkmıyo","s":5}
+{"k":"ses","m":"görüntü önden gidiyo ses arkadan bütün filmlerde böyle","s":5}
+{"k":"bildirim","m":"bildirimler hiç gelmiyo ayarlardan açtım","s":5}
+{"k":"mesaj","m":"mesaj gönderiyorum karşıya gitmiyo hata veriyo","s":5}
+{"k":"Oynatma sorunu","m":"Merhaba, bugün işten yorgun geldim, kanepeye uzandım, film açayım dedim. Hiçbir film açılmıyor, 'oynatıcı yüklenemedi' hatası veriyor. Dün akşam sorunsuz çalışıyordu.","s":6}
+{"k":"Uygulama hatası","m":"Selam, dün yeni bir tablet aldım, çocuklar için. Uygulamanızı indirdim ama uygulama 'cihazınız desteklenmiyor' diyor. Tablet yeni model, neden desteklenmiyor?","s":6}
+{"k":"Site yavaş","m":"Merhaba, bugün evden çalıştım ve aralarda sitenize göz attım. Sayfalar çok yavaş açılıyor, özellikle film detay sayfaları. Diğer siteler hızlı açılıyor.","s":6}
+{"k":"Video kalitesi","m":"Merhaba, yeni televizyonumu kurdum, büyük ekranda film izlemek harika olacaktı. Ama kalite ayarını ne yaparsam yapayım 480p'nin üstüne çıkmıyor. Premium aboneyim.","s":6}
+{"k":"Arama sorunu","m":"Merhaba, bugün arkadaşım bana bir film önerdi, eve gelince aradım. Arama kutusuna yazmaya başlayınca sayfa donuyor, hiçbir şey yazamıyorum.","s":6}
+{"k":"video acılmıyo","m":"merhba hiçbir video açılmıyo siyah ekran geliyo sadece. dün oluyodu bugün olmuyo","s":7}
+{"k":"uygulama","m":"slm uygulama güncelledim açılmıyo artık, logoda kalıyo. silip yükledim yine olmadı","s":7}
+{"k":"site bozuk","m":"site tasarımı bozulmuş gibi yazılar üst üste binmiş, okunmuyo hiçbişey","s":7}
+{"k":"izleme gecmisi","m":"izlediğim filmler izleme geçmişine eklenmiyo, hep boş gözüküyo","s":7}
+{"k":"donma sorunu","m":"filmler sürekli donuyo, internetim iyi başka yerlerde sorun yok. bi bakarmısınız","s":7}
+{"k":"chromecast","m":"chromecast ile televizyona aktarmak istiyom ama bağlanmıyo, cihazı görmüyo","s":7}
+{"k":"Oynatıcı sorunları","m":"Merhaba, oynatıcıda yaşadığım sorunlar:\n- Videolar başlamıyor\n- Başlarsa 1-2 dakikada donuyor\n- Ses ve görüntü uyumsuz\nTarayıcı: Chrome, internet: 50 Mbps.","s":8}
+{"k":"Uygulama hataları","m":"Merhaba,\n• Uygulama açılışta çöküyor\n• Telefon: iPhone 12\n• iOS sürümü: güncel\n• Silip yükledim, sorun devam ediyor\nYardımcı olabilir misiniz?","s":8}
+{"k":"Site hataları","m":"Merhaba,\n1) Ana sayfa açılıyor\n2) Film detayına tıklayınca hata\n3) Hata kodu: 502\n4) Tüm filmlerde aynı\nSunucuda sorun olabilir.","s":8}
+{"k":"Bildirim sorunu","m":"Merhaba,\n- Telefon bildirimleri: gelmiyor\n- E-posta bildirimleri: geliyor\n- Ayarlar: hepsi açık\nUygulama bildirimlerinde sorun var.","s":8}
+{"k":"Performans","m":"Merhaba,\n• Sayfa yüklenme süresi: 30 saniye+\n• Video başlama süresi: 1 dakika\n• Saat: akşam 20-23 arası\nAkşamları site kullanılamıyor.","s":8}
+{"k":"Video acilmiyor","m":"Merhaba, hicbir video acilmiyor, oynat tusuna basinca hata veriyor.","s":9}
+{"k":"Site yavas","m":"selam site cok yavas, sayfalar gec aciliyor. sorun sizde mi","s":9}
+{"k":"Uygulama cokuyor","m":"Merhaba, Android uygulamasi film acarken cokuyor. Telefonu yeniden baslattim, olmadi.","s":9}
+{"k":"Arama","m":"arama kutusu calismiyor, yazdigim hicbir sey icin sonuc cikmiyor","s":9}
+{"k":"Bildirim","m":"Merhaba, bildirimler gelmiyor. Uygulama ve telefon ayarlarinda acik.","s":9}
+{"k":"Ses sorunu","m":"filmlerde ses yok, goruntu var. bilgisayarimin sesi acik","s":9}
+{"k":"Akıllı televizyon uygulaması sorunu","m":"Merhaba, yaklaşık bir aydır sitenizin akıllı televizyon uygulamasını kullanıyorum ve oldukça memnundum. Ancak geçen hafta televizyonun yazılımı güncellendi ve o günden beri uygulama açılıyor ama hiçbir film başlamıyor. Film seçtiğimde siyah ekranda bir süre bekleyip ana menüye geri dönüyor. Uygulamayı silip yeniden kurdum, televizyonu fabrika ayarlarına bile döndürdüm, sorun devam ediyor. Telefondan ve bilgisayardan izlerken hiçbir sorun yok. Televizyon uygulamasının yeni yazılımla uyumlu hale getirilmesini rica ediyorum.","s":10}
+{"k":"Sürekli oturum kapanması ve oynatma hatası","m":"Merhaba, birkaç gündür siteyi kullanırken garip bir sorun yaşıyorum. Film izlerken yaklaşık 15-20 dakika sonra video duruyor ve 'oynatma hatası, lütfen sayfayı yenileyin' yazıyor. Sayfayı yenilediğimde kaldığım yerden devam etmiyor, baştan başlıyor. Farklı tarayıcılarda ve farklı filmlerde denedim, sonuç aynı. Önbelleği ve çerezleri temizledim, reklam engelleyiciyi kapattım. Sorunun sizin taraftan kaynaklandığını düşünüyorum.","s":10}
+{"k":"Yorum ve beğeni sistemi çalışmıyor","m":"Merhaba, sitenizde aktif olarak yorum yazan biriyim. Dün akşamdan beri yorum yazmaya çalıştığımda 'gönderiliyor' yazısı çıkıyor ama yorum hiç yayınlanmıyor. Beğeni butonuna bastığımda sayaç artıyor ama sayfayı yenileyince eski haline dönüyor. Arkadaşlarım da aynı sorunu yaşadığını söyledi, yani benim hesabıma özel bir durum değil. Sistemin kontrol edilmesini rica ediyorum.","s":10}
+{"k":"Mobil veride oynatma sorunu","m":"Merhaba, işe gidip gelirken metroda telefonumdan dizi izlemeyi seviyorum. Wi-Fi'ye bağlıyken her şey sorunsuz ama mobil veriye geçtiğimde videolar hiç başlamıyor, 'ağ hatası' veriyor. Uygulama ayarlarında 'mobil veride oynat' seçeneği açık. Telefonumun mobil verisi de çalışıyor, başka uygulamalarda video izleyebiliyorum. Bu sorunu nasıl çözebilirim?","s":10}
+{"k":"Ekran okuyucu uyumluluğu","m":"Merhaba, görme engelli bir kullanıcıyım ve sitenizi ekran okuyucu ile kullanıyorum. Son yapılan tasarım değişikliğinden sonra butonların çoğu ekran okuyucu tarafından 'düğme' olarak okunuyor, ne işe yaradıkları söylenmiyor. Film oynatıcıda oynat ve durdur butonlarına klavyeyle ulaşamıyorum. Önceden sorunsuz kullanabiliyordum. Erişilebilirlik sorunlarının giderilmesini rica ediyorum.","s":10}
+{"k":"Video","m":"Videoyu ileri sarınca oynatıcı donuyor.","s":1}
+{"k":"Uygulama","m":"Uygulamada karanlık mod açılmıyor, sürekli beyaz kalıyor.","s":1}
+{"k":"Bildirim","m":"Bildirime tıklayınca ilgili sayfa yerine ana sayfa açılıyor.","s":1}
+{"k":"Mesajlar","m":"Mesajlar sayfası açılmıyor, sürekli hata veriyor.","s":1}
+{"k":"Oynatıcı","m":"Oynatma hızı ayarı çalışmıyor, 1.5x seçince yine normal hızda oynatıyor.","s":1}
+{"k":"Profil sayfası","m":"Başka kullanıcıların profil sayfaları açılmıyor, boş geliyor.","s":1}
+{"k":"Ne zaman düzelecek","m":"Dün akşamdan beri video oynatıcı çalışmıyor, sosyal medyada herkes aynı şeyi yazıyor. Bir açıklama yapın bari!","s":2}
+{"k":"Kalite","m":"Premium aboneyim ama kalite seçeneklerinde 720p'den yukarısı görünmüyor! 4K için para veriyorum, oynatıcıyı düzeltin.","s":2}
+{"k":"Bağlantı","m":"Merhaba, siteye girince 'bağlantınız güvenli değil' uyarısı çıkıyor. Girmekten korktum. Sertifikayla ilgili bir şey mi, yoksa benim bilgisayarımda virüs mü var bilmiyorum.","s":3}
+{"k":"Sistem Arızası","m":"Sayın Teknik Destek,\n\nPlatformunuzun mesajlaşma özelliğinde gönderilen mesajlar karşı tarafa ulaşmamaktadır. Konunun incelenmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"altyazı","m":"altyazı ayarlarından boyutu büyütüyom ama değişmiyo hiçbi filmde","s":5}
+{"k":"izleme listesi","m":"izleme listesine ekle butonuna basınca hata veriyo ekleyemiyorum","s":5}
+{"k":"Video","m":"Merhaba, bugün balkonda çay içerken telefondan bir dizi izlemek istedim. Uygulamada video başlıyor ama ekran yatay çevirince video kapanıyor.","s":6}
+{"k":"tarayıcı","m":"firefoxta site açılmıyo chromeda açılıyo, firefoxu kullanmak istiyorum ama","s":7}
+{"k":"Hata","m":"Merhaba,\n- Sayfa: izleme listesi\n- Hata: 'beklenmedik bir hata oluştu'\n- Ne zamandan beri: 2 gün\nListeye erişemiyorum.","s":8}
+{"k":"Oynatici","m":"Merhaba, oynaticidaki ses ayari calismiyor, sesi kisinca yine yuksek kaliyor.","s":9}
+{"k":"Bir haftadır süren yavaşlık","m":"Merhaba, bir haftadır siteniz bende inanılmaz yavaş çalışıyor. Önce internetimden şüphelendim, hız testi yaptım, 100 Mbps çıktı. Başka bir bilgisayardan ve telefondan denedim, hepsinde aynı. Komşum da sizin sitenizi kullanıyor, o da aynı şikâyette. Özellikle film sayfaları ve oynatıcı çok geç yükleniyor. Sunucu tarafında bir sorun olduğunu düşünüyorum.","s":10}
+{"k":"Oynatıcı","m":"Video oynatırken ekran koruyucu devreye giriyor, oynatıcı bunu engellemiyor.","s":1}
+{"k":"Uygulama","m":"iPad uygulaması yatay modda düzgün görüntülenmiyor.","s":1}
+{"k":"Bildirim","m":"Bildirimleri okundu yapıyorum ama yeniden okunmamış görünüyor.","s":1}
+{"k":"Arama","m":"Arama sonuçlarında aynı film beş kez listeleniyor.","s":1}
+{"k":"Yükleme","m":"Film sayfalarındaki görseller yüklenmiyor, kırık resim simgesi görünüyor.","s":1}

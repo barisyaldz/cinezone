@@ -1,0 +1,83 @@
+{"k":"Giriş","m":"Facebook hesabımı kapattım, sitenize Facebook ile giriyordum. Şimdi nasıl gireceğim?","s":1}
+{"k":"Şifre sıfırlama","m":"Şifre sıfırlama e-postasındaki link başka bir hesaba yönlendiriyor gibi.","s":1}
+{"k":"E-posta onayı","m":"E-posta adresimi değiştirdim, onay linki eski adrese gitti. Neden?","s":1}
+{"k":"Hesap güvenliği","m":"Şifremin bir veri sızıntısında yer aldığı uyarısını aldım. Hesabım güvende mi?","s":1}
+{"k":"Oturum geçmişi","m":"Hesabıma hangi cihazlardan giriş yapıldığını nereden görebilirim?","s":1}
+{"k":"Profil adı","m":"Profilde görünen ismimi takma isimle değiştirmek istiyorum.","s":1}
+{"k":"Hesap silme süresi","m":"Hesabımı silme talebi verdim. Veriler ne zaman tamamen siliniyor?","s":1}
+{"k":"Yaş doğrulaması","m":"Yaş doğrulaması istiyor ama kimlik yüklemek istemiyorum. Başka yolu var mı?","s":1}
+{"k":"Hesap e-posta","m":"Aynı e-postayla ikinci bir hesap açmak istiyorum, izin vermiyor.","s":1}
+{"k":"Giriş döngüsü","m":"Giriş yapıyorum, ana sayfaya atıyor, sonra tekrar giriş sayfasına dönüyor. Oturum açılmıyor gibi.","s":1}
+{"k":"Şifre kaydı","m":"Şifre değiştirme sayfasında mevcut şifremi doğru girmeme rağmen yanlış diyor.","s":1}
+{"k":"Ayarlar","m":"Hesap ayarlarındaki dil seçeneği İngilizce kalmış, Türkçeye çeviremiyorum.","s":1}
+{"k":"İnanılmaz","m":"Hesap kurtarma formunu dört kez doldurdum. Her seferinde otomatik 'talebiniz alındı' maili geliyor ve sonra hiçbir şey olmuyor. Hesabımı bana geri verin!","s":2}
+{"k":"Benim hesabım değil","m":"Benim e-postamla biri sitenize üye olmuş ve bana sürekli sizin e-postalarınız geliyor. Ben üye olmadım! Bu hesabı kapatın, e-postamı sisteminizden silin.","s":2}
+{"k":"Şifre sıfırlama işe yaramıyor","m":"Şifremi sıfırlıyorum, giriyorum, ertesi gün yine şifre hatalı diyor. Bir haftada dört kez sıfırladım. Sisteminiz şifremi kaydetmiyor mu?","s":2}
+{"k":"Hesabımda başkası var","m":"Hesabıma girdiğimde başka birinin profili açılıyor! Onun izleme listesi, onun yorumları. Benim bilgilerim nerede? Bu ciddi bir güvenlik açığı.","s":2}
+{"k":"Kullanıcı adımı aldılar","m":"Hesabımı kısa süreliğine sildim, geri açtığımda kullanıcı adımı başkası almış. Yıllardır o adı kullanıyorum, geri istiyorum.","s":2}
+{"k":"Hesap","m":"Merhaba, şifremi değiştirdim ama telefonumdaki uygulama hâlâ eski şifreyle açık. Bu güvenli mi, yoksa bir şey mi bozuldu? Diğer cihazlardan da çıkış yapmam gerekiyor mu, emin olamadım.","s":3}
+{"k":"Doğrulama","m":"Merhaba, kayıt olurken bir e-posta geldi ama içindeki kodu girmem gereken yeri bulamadım. Sayfayı kapattım galiba. Şimdi giriş yapmaya çalışınca 'hesabınızı doğrulayın' diyor. Kodu nereye yazacağım?","s":3}
+{"k":"Verilerim","m":"Merhaba, izleme geçmişimi temizlemek istiyorum ama hesabımı silmek istemiyorum. Geçmişi silersem önerilerim de sıfırlanır mı? Bir de puanlarım etkilenir mi, bilmiyorum.","s":3}
+{"k":"İki farklı e-posta","m":"Merhaba, iki e-posta adresim var ve hangisiyle kayıt olduğumu hatırlamıyorum. İkisine de şifre sıfırlama istedim, sadece birine geldi ama o hesap boş görünüyor. Diğer hesabım nerede olabilir?","s":3}
+{"k":"Gizlilik","m":"Merhaba, profilimde gerçek adım görünüyor sanırım, arkadaşlarım beni bulmuş. Bunu gizlemek istiyorum ama ad alanını boş bırakınca kaydetmiyor. Ne yapabilirim?","s":3}
+{"k":"Veri Silme Başvurusu","m":"Sayın Yetkili,\n\nPlatformunuzda adıma kayıtlı hesabın kapatılmasını ve KVKK kapsamında tüm kişisel verilerimin imha edilmesini talep ederim. Yorumlarımın da kaldırılmasını rica ederim.\n\nSaygılarımla,\nTolga","s":4}
+{"k":"Hesap Erişim Problemi","m":"Merhaba,\n\nİki gündür hesabıma giriş yapamamaktayım. Şifre sıfırlama işlemini gerçekleştirdim ancak sorun devam etmektedir. Konunun incelenmesini rica ederim.\n\nİyi çalışmalar dilerim.","s":4}
+{"k":"E-posta Değişikliği Talebi","m":"Sayın Destek Ekibi,\n\nHesabıma kayıtlı e-posta adresinin güncellenmesini talep ediyorum. Mevcut adrese erişimim bulunmamaktadır. Kimlik doğrulaması için gerekli bilgileri sağlamaya hazırım.\n\nSaygılarımla.","s":4}
+{"k":"Kişisel Verilerin Düzeltilmesi","m":"Sayın İlgili,\n\nHesabımda kayıtlı doğum tarihi ve cinsiyet bilgilerimin hatalı olduğunu fark ettim. Bu bilgilerin düzeltilmesini rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"Güvenlik İhlali Şüphesi","m":"Sayın Yetkili,\n\nHesabımdan tarafımca gönderilmemiş özel mesajlar gönderildiğini fark ettim. Hesabımın güvenliğinin incelenmesini ve tüm oturumların sonlandırılmasını talep ederim.\n\nSaygılarımla.","s":4}
+{"k":"kod","m":"giriş yaparken kod istiyo kod gelmiyo napcam","s":5}
+{"k":"şifre","m":"şifremi değiştirdim ama hala eski şifreyle giriliyo garip","s":5}
+{"k":"hesap","m":"hesabım aniden çıkış yaptı sonra şifre yanlış dedi biri mi değiştirdi","s":5}
+{"k":"silme","m":"hesabı sildim ama hala mail geliyo sizden","s":5}
+{"k":"e posta","m":"mailimi değiştirmek istiyorum eski maili kullanmıyorum artık","s":5}
+{"k":"kayıt","m":"kayıt ol deyince bu kullanıcı adı alınmış diyo hepsini denedim","s":5}
+{"k":"profil","m":"profilimdeki biyografi kısmına yazı yazamıyorum kaydetmiyo","s":5}
+{"k":"Hesap güvenliği","m":"Merhaba, bugün iş yerinde bilgi güvenliği eğitimi aldık ve tüm hesaplarımın şifresini değiştirmeye karar verdim. Sizin sitede iki adımlı doğrulamayı nasıl açabilirim, bulamadım.","s":6}
+{"k":"Giriş","m":"Selam, yeni telefon aldım, hayatımın en pahalı alışverişiydi. Uygulamayı kurdum ama giriş yaparken 'hesap bulunamadı' diyor. Eski telefonda hâlâ açık, sorun ne?","s":6}
+{"k":"Hesap silme","m":"Merhaba, yurt dışına taşınıyorum, valizleri hazırlıyorum. Gitmeden önce burada kullandığım hesapları kapatıyorum. Sizin hesabımı da silebilir misiniz?","s":6}
+{"k":"Şifre sorunu","m":"Merhaba, bu hafta sonu yaylaya gidiyoruz, yolda film indirip izlemek istedim ama giriş yapamadım. Şifreyi doğru giriyorum, 'çok fazla deneme yapıldı' diyor ama ilk denememdi.","s":6}
+{"k":"E-posta","m":"Merhaba, düğün hazırlıkları yüzünden çok yoğunum, kusura bakmayın. Evlendikten sonra soyadım değişti ve yeni e-posta adresi aldım. Hesabımdaki adı ve e-postayı güncellemek istiyorum.","s":6}
+{"k":"sifre sifirlama","m":"merhaba şifre sıfırlma kodunu giriyorum hatalı kod diyo, 3 kere yeni kod istedim heppsi hatalı","s":7}
+{"k":"hesabım silinmiş","m":"slm hesabım silinmiş gözüküyo ben silmedim, uzun süre girmedim diye mi sildiniz","s":7}
+{"k":"giriş yapamıyom","m":"bilgisayardan giriş yapamıyom telefondan oluyo, tarayıcı sorunumu acaba yoksa hesabımı","s":7}
+{"k":"mail adresim","m":"mail adresimi değiştirmek istiyorum ayarlarda değiştir diyince şifre istiyo ama şifremi unutum","s":7}
+{"k":"biri girmiş","m":"hesabımda benim yapmadığım puanlamalar var, birisi girmiş olabilirmi şifremi kimseyle paylaşmadım","s":7}
+{"k":"Hesap kurtarma","m":"Merhaba,\n- Kayıtlı e-posta: artık kullanılmıyor\n- Telefon numarası: değişti\n- Kullanıcı adı: biliyorum\n- Son giriş: yaklaşık 6 ay önce\nHesabıma nasıl erişebilirim?","s":8}
+{"k":"Şüpheli etkinlik","m":"Merhaba,\n• Bilmediğim bir cihazdan giriş bildirimi geldi\n• İzleme geçmişimde tanımadığım filmler var\n• Şifremi değiştirdim\nBaşka ne yapmam gerekiyor?","s":8}
+{"k":"Kayıt sorunu","m":"Merhaba,\n1. Kayıt formunu doldurdum\n2. 'Kayıt başarılı' yazdı\n3. Doğrulama e-postası gelmedi\n4. Giriş yapınca 'e-posta doğrulanmadı' diyor\nNe yapmalıyım?","s":8}
+{"k":"Hesap ayarları","m":"Merhaba,\n- Kullanıcı adımı değiştirmek\n- Profil fotoğrafımı silmek\n- Doğum tarihimi gizlemek\nistiyorum. Hangisi mümkün?","s":8}
+{"k":"Veri silme","m":"Merhaba,\n• Hesap: silinsin\n• Yorumlar: anonimleştirilsin\n• E-posta listesi: çıkarılsın\nTalebimin onayını bekliyorum.","s":8}
+{"k":"Giris sorunu","m":"Merhaba, yeni cihazdan giris yaparken dogrulama kodu istiyor ama kod e-postama gelmiyor.","s":9}
+{"k":"Hesabim calindi","m":"selam hesabimin sifresi degismis ve mail adresi de degismis, ben yapmadim. hesabi nasil geri alirim","s":9}
+{"k":"Kisisel veriler","m":"Merhaba, hakkimda hangi verileri tuttugunuzu ogrenmek istiyorum. KVKK basvurusu nasil yapiliyor?","s":9}
+{"k":"Profil fotografi","m":"profil fotografimi degistiremiyorum, yukle deyince bir sey olmuyor","s":9}
+{"k":"Iki adimli dogrulama","m":"Merhaba, iki adimli dogrulamayi kapatmak istiyorum ama kod istiyor, telefonum yaninda degil.","s":9}
+{"k":"Hesap silme","m":"Merhaba, hesabimi silmek istiyorum ama yorumlarim kalsin mi silinsin mi bilmiyorum, ikisi de mumkun mu?","s":9}
+{"k":"Hesabımın e-postası başkasına ait","m":"Merhaba, yıllar önce üniversite e-postamla kayıt olmuştum. Mezun olduktan sonra üniversite adresimi kapattı ve galiba o adres başka bir öğrenciye verilmiş. Geçen gün şifre sıfırlama e-postası istediğimde hiçbir şey gelmedi, ama o öğrencinin benim hesabıma erişebileceğinden endişeleniyorum. Hesabımın e-postasını kişisel adresimle değiştirmek ve güvenliğini sağlamak istiyorum. Kimliğimi doğrulamak için gereken bilgileri verebilirim.","s":10}
+{"k":"Hesabım farklı bir hesapla karıştı","m":"Merhaba, geçen hafta telefonumdaki uygulamaya Google ile giriş yaptım. O günden beri telefonda gördüğüm hesap bilgisayardaki hesabımdan farklı: izleme listesi boş, puanlarım yok. Sanırım Google ile girdiğimde yeni bir hesap oluşturuldu çünkü asıl hesabımı e-posta ve şifreyle açmıştım. İki hesabın birleştirilmesini ya da en azından Google girişinin asıl hesabıma bağlanmasını istiyorum.","s":10}
+{"k":"Annemin hesabı","m":"Merhaba, annem teknolojiyle çok arası olmayan biri, sitenize kendi başına üye olmuş ama şifresini nereye yazdığını hatırlamıyor. E-posta adresini de ben kurmuştum, onun şifresini de unutmuş. Annemin yanında oturuyorum, ondan izin alarak yazıyorum. Hesaba erişim için kimlik doğrulama yapabilir misiniz, yoksa yeni bir hesap mı açmalıyız? İzleme listesi onun için önemli.","s":10}
+{"k":"Hesap silme ve abonelik","m":"Merhaba, uzun süredir sitenizi kullanıyordum ama artık hesabımı tamamen silmek istiyorum. Aboneliğimi geçen ay iptal ettim, şu an ücretsiz kullanıcı görünüyorum. Silme butonuna bastığımda 'aktif aboneliğiniz var, önce iptal edin' uyarısı çıkıyor. Hesap ayarlarında abonelik iptal edilmiş görünüyor. Hesabımın silinmesini ve tüm verilerimin kaldırılmasını rica ediyorum.","s":10}
+{"k":"Oltalama e-postası","m":"Merhaba, dün sizin logonuzu taşıyan bir e-posta aldım. 'Hesabınız askıya alınacak, bilgilerinizi doğrulayın' diyordu. Maalesef linke tıklayıp e-posta ve şifremi girdim. Sonra adresin sizin sitenizin adresi olmadığını fark ettim. Hemen şifremi değiştirdim ama hesabımda başka değişiklik yapılmış mı bilmiyorum. Hesabımı kontrol edip güvenli olduğundan emin olabilir misiniz?","s":10}
+{"k":"Doğrulama","m":"Telefon numaramı doğrulamak istiyorum, SMS gelmiyor.","s":1}
+{"k":"Hesap bilgileri","m":"Hesabımdaki adres bilgisini silmek istiyorum.","s":1}
+{"k":"Giriş sorunu","m":"Şifremi doğru girdiğim halde 'hesap devre dışı' uyarısı alıyorum. Neden devre dışı?","s":1}
+{"k":"Çocuk profili","m":"Hesabıma çocuk profili ekleyebilir miyim?","s":1}
+{"k":"Hesap","m":"Kayıtlı e-postama erişimim var ama şifre sıfırlama 'kullanıcı bulunamadı' diyor.","s":1}
+{"k":"Yeter","m":"Hesabımı silmek için bir saattir uğraşıyorum. Menüden menüye yönlendiriyorsunuz, silme butonu yok. Hesabımı derhal silin.","s":2}
+{"k":"Kod gelmiyor","m":"İki adımlı doğrulama kodu gelmediği için iki gündür giremiyorum. Destek de cevap vermiyor. Nasıl bir güvenlik bu?","s":2}
+{"k":"Ayarlar","m":"Merhaba, hesabımın e-posta bildirimlerini kapattım ama yine geliyor. Yanlış yerden mi kapattım acaba? Bir de mobil bildirimler ayrı mı ayarlanıyor?","s":3}
+{"k":"Hesap Kapatma","m":"Sayın Yetkili,\n\nHesabımın kapatılmasını talep ediyorum. Kapatma sonrasında verilerimin ne kadar süre saklanacağı hususunda bilgi rica ederim.\n\nSaygılarımla.","s":4}
+{"k":"şifre","m":"şifremi değiştirmek istiyorum hesaba girdim ama şifre değiştir yeri yok","s":5}
+{"k":"hesap","m":"hesabıma girince boş bi sayfa çıkıyo sadece benim hesabımda böyle diğer hesaplarla oluyo","s":5}
+{"k":"Hesabım","m":"Merhaba, bugün doğum günüm, kendime hediye olarak premium almayı düşünüyordum. Ama önce hesabıma girebilmem lazım, şifremi unuttum ve sıfırlama e-postası eski adresime gidiyor.","s":6}
+{"k":"hesap güvenligi","m":"şifremi bi arkadaşımla paylaşmıştım artık paylaşmak istemiyom, onu hesabımdan nasıl çıkarırım","s":7}
+{"k":"Hesap sorunu","m":"Merhaba,\n- Uygulamada giriş: başarılı\n- Web sitesinde giriş: 'hesap bulunamadı'\n- Aynı e-posta ve şifre\nSorun nedir?","s":8}
+{"k":"Kullanici adi","m":"Merhaba, kullanici adimda Turkce karakter var ve bazi yerlerde bozuk gorunuyor. Degistirebilir miyim?","s":9}
+{"k":"Hesap güvenliği konusunda endişeler","m":"Merhaba, son zamanlarda başka sitelerde hesaplarımın ele geçirildiğini öğrendim, hepsinde aynı şifreyi kullanıyormuşum. Sizin sitede de aynı şifre vardı. Hemen değiştirdim ama hesabıma son bir ayda hangi cihazlardan giriş yapıldığını görmek ve tanımadığım oturumları kapatmak istiyorum. Bir de hesabımla ilgili bir değişiklik yapıldığında bana bildirim gelmesini sağlayabilir miyim?","s":10}
+{"k":"E-posta değişikliği","m":"Hesap e-postamı değiştirdim, şimdi iki e-posta da doğrulanmamış görünüyor.","s":1}
+{"k":"Şifre","m":"Şifre sıfırlama sayfası açılmıyor, linke tıkladığımda boş sayfa geliyor.","s":1}
+{"k":"Profil","m":"Profilimi herkese açık yaptım ama arkadaşlarım göremediğini söylüyor.","s":1}
+{"k":"Hesap","m":"Hesabımı kapatmak yerine sadece yorumlarımı ve puanlarımı toplu silebilir miyim?","s":1}
+{"k":"Giriş","m":"Hesabıma girince 'oturumunuz başka bir cihazda açık' diyor ve atıyor.","s":1}
+{"k":"Bilgi talebi","m":"Hesabım ne zaman oluşturuldu, bunu öğrenebilir miyim?","s":1}
+{"k":"Şifre güvenliği","m":"Şifremi değiştirmek istiyorum ama sistem eski şifremi tekrar kullanmama izin vermiyor, bu normal mi?","s":1}

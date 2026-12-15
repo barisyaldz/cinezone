@@ -1,0 +1,40 @@
+{"k":"Giriş reddediliyor","m":"Girişte 'kullanıcı bulunamadı' diyor, yıllardır aynı e-postayı kullanıyorum.","s":1}
+{"k":"Giriş denemesi","m":"Çok fazla hatalı deneme yaptım, geçici olarak beklemem isteniyor. Bekledim ama yine açılmadı.","s":1}
+{"k":"Doğrulama","m":"İki adımlı doğrulama açtım, telefonu kaybettim, kod alamıyorum.","s":1}
+{"k":"kod","m":"sms kodu gelmiyor giris yapamiyorum","s":9}
+{"k":"Fotoğraf","m":"Profil resmi yükle diyorum, yüklendi yazıyor ama hep varsayılan resim görünüyor.","s":1}
+{"k":"Profil adım","m":"Görünen adımı güncelliyorum, kaydet deyince geri eski hâline dönüyor.","s":1}
+{"k":"Doğum tarihi","m":"Kayıtta doğum yılımı yanlış girmişim, profilimden değiştiremiyorum.","s":3}
+{"k":"gizli profil","m":"profilimi sadece arkadaslarim gorsun istiyorum ayari calismiyor","s":9}
+{"k":"Mail değişikliği","m":"Kayıtlı adresimi yenisiyle değiştirmek istiyorum, onay eski adrese gidiyormuş ama ona erişimim yok.","s":1}
+{"k":"Hesabım başkasında","m":"Birisi hesabıma girmiş, şifremi değiştirmiş. Lütfen hesabı bana geri verin.","s":2}
+{"k":"Tanımadığım yorumlar","m":"Benim yazmadığım yorumlar profilimde görünüyor, hesabıma biri girmiş olmalı. Önce şifremi güvene almak istiyorum.","s":3}
+{"k":"Oltalama","m":"Destek ekibi gibi yazan birine kullanıcı adımı ve şifremi verdim, sonra şüphelendim. Hesabımı nasıl koruyabilirim?","s":3}
+{"k":"Şüpheli giriş uyarısı","m":"Bana yeni cihazdan giriş yapıldı maili geldi, o saatte uyuyordum.","s":1}
+{"k":"Oturum kapatma","m":"Eski telefonumu sattım, hesabım orada açık kalmış. Tüm cihazlardan nasıl çıkış yaparım?","s":1}
+{"k":"Ortak bilgisayar","m":"Kütüphanedeki bilgisayarda oturumumu açık bırakmış olabilirim, uzaktan kapatabilir miyim?","s":3}
+{"k":"Veri talebi","m":"Sayın yetkili, 6698 sayılı kanun uyarınca hakkımda tuttuğunuz kişisel verilerin bir dökümünü talep ediyorum.","s":4}
+{"k":"verilerim silinsin","m":"Hesabımla birlikte kayıtlı tüm kişisel bilgilerimin silinmesini istiyorum.","s":1}
+{"k":"hesap silme","m":"hesabımı sil butonunu bulamıyorum nerede","s":5}
+{"k":"Hesabımı kapatın","m":"Artık kullanmıyorum, hesabımı tamamen kapatmak istiyorum. Ödemeyle ilgili bir sorunum yok.","s":1}
+{"k":"Lakap","m":"Kullanıcı adımı yıllar önce çocukken seçmişim, daha düzgün bir şeyle değiştirmek istiyorum.","s":6}
+{"k":"Kullanıcı adı alınmış","m":"Yeni kullanıcı adı seçiyorum, hepsi alınmış diyor. Kaç kere değiştirebiliyoruz?","s":3}
+{"k":"Apple girişi","m":"Apple ile devam et deyince e-postamı gizlemiş, şimdi hesabımı e-postayla bulamıyorum.","s":3}
+{"k":"İki hesap","m":"Biri Google diğeri e-postayla iki hesabım çıktı, tek hesapta toplayabilir miyim?","s":1}
+{"k":"Hesap açamıyorum","m":"Kayıt olurken 'bu e-posta zaten kayıtlı' diyor, ben hiç üye olmadım.","s":1}
+{"k":"sifre sifirlama","m":"sifre sifirlama linkine tikliyorum gecersiz diyor","s":9}
+{"k":"Yeni şifre","m":"Şifremi yeniliyorum, 'eskisiyle aynı olamaz' diyor ama eskisini hatırlamıyorum bile.","s":6}
+{"k":"Telefon numaram","m":"Hesabımdaki telefon numarasını kaldırmak istiyorum, nereden yapılıyor?","s":1}
+{"k":"Şifre kabul etmiyor","m":"Şifrem doğru, başka hiçbir uyarı yok, sadece giriş başarısız yazıyor.","s":2}
+{"k":"Çocuk profili","m":"Çocuğum için ayrı profil oluşturmak istiyorum, hesap ayarlarında göremedim.","s":3}
+{"k":"Bildirim tercihi","m":"Hesap ayarlarından pazarlama e-postalarını kapatmak istiyorum, seçeneği bulamadım.","s":1}
+{"k":"Doğrulama e-postası","m":"Yeni üyeyim, onay maili bir türlü ulaşmıyor, tekrar gönder dedim onu da almadım.","s":1}
+{"k":"hesap","m":"hesabimi donduramaz miyim silmek istemiyorum bi sure ara vericem","s":7}
+{"k":"Vefat","m":"Babamız vefat etti, onun hesabının kapatılması için hangi belgeler gerekiyor?","s":4}
+{"k":"Ad soyad","m":"Merhaba,\n- Eski soyadım: kayıtlı\n- Yeni soyadım: evlilik sonrası değişti\nProfilde nasıl güncellerim?","s":8}
+{"k":"Eski hesap","m":"Yıllar önce açtığım hesabın e-postası artık yok. Kullanıcı adımı biliyorum, hesabı nasıl kurtarırım?","s":3}
+{"k":"Kardeşim şifreyi değiştirmiş","m":"Küçük kardeşim hesabımın şifresini değiştirmiş ve unutmuş, ikimiz de giremiyoruz. E-postam hâlâ benim.","s":6}
+{"k":"Biri e-postamı değiştirdi","m":"E-posta adresimin değiştirildiğine dair bildirim aldım, işlemi ben yapmadım. Acil geri alın.","s":2}
+{"k":"Oturum düşüyor","m":"Hesabımda sürekli 'tekrar giriş yapın' uyarısı çıkıyor, biri mi giriyor anlamadım. Şifremi değiştirmeli miyim?","s":3}
+{"k":"parola","m":"parolamı sıfırladım ama telefondaki uygulama eski parolayı istiyor","s":5}
+{"k":"Hakkımda","m":"Profilimdeki şehir bilgisini silmek istiyorum, boş bırakınca kaydetmiyor.","s":1}

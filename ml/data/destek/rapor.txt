@@ -1,0 +1,36 @@
+Ham kayıt: 1680
+
+Tekrar / benzerlik kontrolü:
+  [tekrar] OTHER_3.jsonl:17 = OTHER_1.jsonl:68: ....
+
+Temiz kayıt: 1679  ->  train 1430, val 249
+
+Etiket       toplam  train   val
+PAYMENT         218    187    31
+ACCOUNT         210    178    32
+BAN_APPEAL      208    177    31
+CONTENT         211    180    31
+TECHNICAL       210    178    32
+COMMUNITY       210    178    32
+SUGGESTION      206    176    30
+OTHER           206    176    30
+
+Stil dağılımı (toplam):
+   1: 532
+   2: 149
+   3: 160
+   4: 109
+   5: 161
+   6: 112
+   7: 115
+   8: 102
+   9: 140
+  10: 99
+
+Kelime sayısı (konu+mesaj): min 2, medyan 13, ort 17, maks 72
+
+Test seti (test_zor.jsonl) sızıntı kontrolü:
+  80 test örneği: PAYMENT 10, ACCOUNT 10, BAN_APPEAL 10, CONTENT 9, TECHNICAL 11, COMMUNITY 10, SUGGESTION 10, OTHER 10
+
+Test seti (test_yeni.jsonl) sızıntı kontrolü:
+  80 test örneği: PAYMENT 10, ACCOUNT 10, BAN_APPEAL 10, CONTENT 10, TECHNICAL 10, COMMUNITY 10, SUGGESTION 10, OTHER 10
